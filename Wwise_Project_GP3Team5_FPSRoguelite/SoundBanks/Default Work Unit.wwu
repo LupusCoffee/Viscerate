@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{FB97D452-D02B-49E0-9075-73F2C80F9242}" SchemaVersion="123">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{FB97D452-D02B-49E0-9075-73F2C80F9242}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="SfxBank" ID="{3BD65F6A-5241-4A48-A76D-2B599204E96B}">
+					<ObjectInclusionList>
+						<ObjectRef Name="ChurchVerb" ID="{B791D1B3-0839-404B-8704-34BEC3D5AF93}" WorkUnitID="{A1C436F9-0611-43EC-BE4A-4C71136D610A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_EnterRoom" ID="{B8CBC38F-E852-404F-9D78-05ED88BD6963}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_PlayerMelee" ID="{1459CAE3-11F7-4060-AFAE-0DC0E7E9DFA5}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_SMG_R_Impact" ID="{9B96A0E8-3389-4070-B4C2-43BBF84DBD89}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_FireballImpact" ID="{8DE20016-392C-4071-830B-DC68A09A5E6E}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_GunShotCrossfade_Pistol" ID="{143FBCC0-AAE4-4077-AA83-F1CD94C1D543}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Switch_Gameplay" ID="{766652C6-05CA-408B-902B-D5814DD6BACB}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_EnemyOnFireLoop" ID="{FA8E2490-DD74-40A8-9864-D0A84480DC0E}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SetDeathRTPC_Min" ID="{0F4BA998-B1F1-40B2-AB68-FE068974966F}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Lunge_Claws" ID="{0809534D-5558-40BE-89C7-A315DC96AD36}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_PlayerLand" ID="{1CAC8799-E7A0-40DF-A2D4-6BEB65401C82}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_EnemyGunShot1" ID="{13347422-3C5C-40EF-83AA-64013F201F51}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Boss_GroundSlam" ID="{618BCADC-BF20-418B-BBC8-F9CB605AB8C1}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ElementalFire" ID="{FAC13495-9024-418E-A6F7-A1B64EF6C505}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ExitRoom" ID="{14B221E0-D3A3-41BB-81E4-6C38D8048E69}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_drone_church2" ID="{69042E92-4761-41EB-BA79-794BB7A68B8F}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_DeathMarkerSFX" ID="{E3596C5A-840F-41F1-B2ED-476E82D89B72}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Ambience" ID="{6774BECB-DBEC-4251-B444-09DAE2A61A09}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ModuleRip" ID="{306AD8C2-F6AE-4258-AEFE-418B6830423E}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Boss_Laser" ID="{2DC1CA34-E123-42DB-89B4-587F1D5DECB2}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_PlayerDash" ID="{9EDAB5E0-2284-4305-9973-9E1F487A7302}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Boss_Laser_01" ID="{B9F147F3-D4DB-431B-8572-72FFC790E425}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_PoiseBreak" ID="{2091CFB6-36B5-433E-AB65-5477A0974FF1}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_RedBarrelExplosion" ID="{5B69A59A-C9B4-4391-B340-C14829F5DFFA}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_HealPlaceholder" ID="{086D1BD9-7D62-43B7-AAD3-B6401F860065}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_CriticalHitTry5000" ID="{93901CC7-BC6E-43D5-8CE1-EBF34C4667AB}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="RoomVerb_Big" ID="{6D46CD03-52F6-43FD-8DCC-3297A400F65E}" WorkUnitID="{A1C436F9-0611-43EC-BE4A-4C71136D610A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_EnemySpawnPortal" ID="{CE260B54-B48D-4470-98D0-829DD651D222}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="RoomVerb_Small" ID="{4877AC5C-CE82-44C8-B41E-4D35E6FA53F6}" WorkUnitID="{A1C436F9-0611-43EC-BE4A-4C71136D610A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ReloadCylinderDrop_Shotgun" ID="{32210510-D518-4506-B102-21800652445A}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_KickSuperImpact" ID="{026B99D1-FB70-451F-AF59-315E066E16D1}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ReloadCylinderDrop" ID="{2F942335-374B-452A-922E-80F3C352EB1D}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_GoblinScream" ID="{806831B8-53C5-4565-9E01-D1C7BCADF964}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Boss_Charge_Laser" ID="{F82F8280-C716-45D2-B56D-F99F9B6993B3}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ElementalIce" ID="{5A7A9C04-5E84-45E8-AC1F-52A84ED8D07C}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ReloadWindup_Shotgun" ID="{4081BDA3-C26C-45F5-ABDD-0AB08E812A9E}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Boss_Jump" ID="{F7BE8777-78D5-462E-A499-CAFC4B91AAB1}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Boss_Charge_Laser" ID="{6B7064B5-3C9D-4666-8064-50AD9FAFD399}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_PunchImpact" ID="{0B6D3B0C-F716-46E6-8FEB-C1EBA97F0D51}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_SMG_R_Eject" ID="{361C5F87-38D2-474D-8D24-B6FA27A8A309}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_EnemyFootstep" ID="{F1B7E6FB-5980-4755-8F98-3DFBF4FE7686}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_CoinCollect" ID="{69DBC47F-4992-476A-AF3D-086EC6C01E40}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_PlayerJump" ID="{C6CBDF6B-0C73-478E-9427-97B8B95CDC8E}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Boss_Heart_Pump" ID="{AABE1BA2-ADBF-478F-999E-0C29C608D959}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_UI_Confirm" ID="{999EC023-262C-47A5-BCD7-49C240E519EA}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_JumpPad" ID="{5E821229-3C0F-47B1-8287-E5F891DBCECD}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_SMG_R_Windup" ID="{9A9B7433-D275-47ED-829D-D9CB6C069DF8}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_PlayerDash" ID="{490C3912-07AA-47F0-B110-7D6FA3D84697}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="OutsideVerb" ID="{6C65E8B9-7D45-47F7-A802-284EB92EDCA0}" WorkUnitID="{A1C436F9-0611-43EC-BE4A-4C71136D610A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_PunchTelegraphSwing" ID="{F124BD34-5665-4802-B41A-4F5513EA4E39}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_UI_Hover" ID="{712FF680-D43B-4817-B850-DFD6935C2F52}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Boss_Heart_Pump" ID="{450A0E2E-22C1-4849-8675-756291D50F5B}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_KickImpact" ID="{8282C2C1-CC74-4867-A3AE-A50124C56F8A}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Boss_AOE_Charge" ID="{2A19962B-2405-4886-ACD7-05717E3CEA46}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Boss_AOE_Charge" ID="{95510686-E655-48D9-B87C-1269DEAE7FE7}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Windup" ID="{E793EF33-7123-48FA-BFC7-B1CC0F86A1F9}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SetDeathRTPC_Max" ID="{C57B79AE-E481-495E-A3A8-48D7A0ABA600}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="ZonghaoLevel1" ID="{BBD4126B-041D-4992-97D7-9C76B9524B90}" WorkUnitID="{A1C436F9-0611-43EC-BE4A-4C71136D610A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ReloadWindup" ID="{298A0095-03AD-49AF-8167-3F775E3A68AC}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_FootstepSwitchContainer" ID="{5BA8FBDD-3D05-49BE-8291-3E025DCC7DB1}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_GunShotOne_Pistol" ID="{E3EE7173-BE6C-49D0-A95A-FE578B27617B}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Switch_Gameplay" ID="{203C04F3-AAB8-49E0-92BF-DF6E6ACF574F}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ElementalErosion" ID="{5538CA7D-B3A7-49FD-9F09-578208EBD1C2}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_transition_effect" ID="{E64ADB7D-57E2-4A01-AD8B-519F1B88308D}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Playlist_Menu" ID="{46BF5F75-6F29-4A7E-B523-360CCDFE22A6}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_UI_Cancel" ID="{7832847C-65A2-4AD9-9352-A43377FF082B}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Playlist_Menu" ID="{E7A50D2F-E30C-4AEB-B97D-D12FC52C6A54}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ElementalShock" ID="{DCC686CD-E438-4B99-8ED0-47A89488E9D2}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_womb2" ID="{56F1E953-3516-4BF8-A14E-D5C07925DC0F}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_KillGore" ID="{B8D35534-B159-4BFF-9039-40EDA12ACB2A}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_dnb_jungle_try_900" ID="{7A5D8B62-DCBB-4C16-B0EB-077F17361529}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ModulePlace" ID="{35F1799E-7C8D-4C70-9102-C69583A256D1}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Boss_AOE_Blast" ID="{576372F6-3E4B-4C88-9F0A-8A0CA6A6BF41}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ConsumeUpgrade2" ID="{31C8A607-D8E5-4CAC-BD5E-7B788C97809D}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_BulletImpact" ID="{AA70E018-D95E-4D4D-87AF-2A60574476CF}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="RoomVerb_Medium" ID="{B8AC85F9-D21A-4D6C-A153-7B0AA6586B08}" WorkUnitID="{A1C436F9-0611-43EC-BE4A-4C71136D610A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_drone_church1" ID="{7E01CDAD-734A-4D7A-B7C4-20F7F0C74153}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_womb2" ID="{C6E09893-E213-4D88-A349-28AF4CFC0695}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Boss_EarthShatter" ID="{21F15CF4-A487-4DA7-9AB9-42CB3CD72EFB}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_EnemyOnFireLoop" ID="{97F46002-C1DF-4E02-872C-B1447333D2C5}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ReloadImpact_Shotgun" ID="{3524D880-104C-4E1F-AE96-004184074FCF}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Lunge_Stomach" ID="{74D79B1F-5C5B-4E26-BE5D-D48AAA5C6179}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_GunFullReload" ID="{41A2B52C-CB55-4E39-A4C9-111151D80D6A}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="ChurchVerb_01" ID="{E0A7E248-BCFD-4E8C-B32E-457D0FBC1F73}" WorkUnitID="{A1C436F9-0611-43EC-BE4A-4C71136D610A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ModuleDenied" ID="{1A8D9B74-1484-4EE4-86D3-BFD8AC30C8DD}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_drone_factory" ID="{34B2ADE5-77D0-4EF9-B038-BE645CECDBE8}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_Boss_Laser" ID="{FCC08E64-4085-4EFC-804C-99A761151B58}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_ReloadImpact" ID="{87EA3CD6-D399-4F1A-9A5D-23206CE8F472}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_GunReload_Full" ID="{9577E107-F1C6-4FBE-A91D-19A5CFB9CF8A}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_HitMarkerSFX" ID="{4E5440B3-198A-4FCD-BD24-243E42812F19}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+				<SoundBank Name="MusicBank" ID="{89DB65F5-696F-40A3-987B-58A3CD54A412}">
+					<ObjectInclusionList/>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

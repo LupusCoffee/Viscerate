@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{366D1254-689D-4F17-ACDE-E34ECE046940}" SchemaVersion="123">
+	<States>
+		<WorkUnit Name="Default Work Unit" ID="{366D1254-689D-4F17-ACDE-E34ECE046940}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="PlayerStates" ID="{D629D37F-EE25-47F6-9380-62836B89B285}">
+					<ChildrenList>
+						<State Name="None" ID="{3D44C848-C05F-4667-8DD9-D5488295144B}"/>
+						<State Name="Walking" ID="{AAB0F4A0-5822-4503-8D5D-0D5C74525A76}"/>
+						<State Name="Running" ID="{D476DAED-A77B-4977-B8A6-F999CD30D350}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="GameplayStates" ID="{457E6F6C-D9A9-49B9-AE9A-5788FFFED556}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="0.5"/>
+					</PropertyList>
+					<ChildrenList>
+						<State Name="None" ID="{77F52BBB-20B5-434D-8ACD-BD860F3A5B11}"/>
+						<State Name="InBattle" ID="{A1B29BFB-0C68-42AE-8F01-1E0224EA03E3}"/>
+						<State Name="PreFirstBattle" ID="{CC78CDE0-BE14-46E4-858C-036F1CADABB9}"/>
+						<State Name="BetweenBattles" ID="{6A3DD158-1F92-4081-AF69-C70919A63D1C}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="SectorType" ID="{DCEBBBD9-9216-4A67-8E49-75A5667B3F8B}">
+					<ChildrenList>
+						<State Name="None" ID="{EC33FD9C-4D25-4183-8325-7CE5D0603129}"/>
+						<State Name="Entrance" ID="{0729E526-6947-4974-88BC-5A421C2C40BA}"/>
+						<State Name="Fight" ID="{155BA81F-38BB-45CD-8E7E-5C2F2920F28B}"/>
+						<State Name="Treasure" ID="{8BACAC16-5E2A-4761-919E-FC84090A0400}"/>
+						<State Name="Choice" ID="{A27CF367-CC2E-477E-89D0-0BB60AAE7718}"/>
+						<State Name="Shop" ID="{EDA4FA70-9AB3-45E3-945B-62FB9EB5244E}"/>
+						<State Name="Challenge" ID="{4598C83A-F8DE-45D7-82B2-AAF31E61C646}"/>
+						<State Name="Elite" ID="{A620F553-A266-4DEC-AF45-D9DCBD3B3676}"/>
+						<State Name="Boss" ID="{AAD2F131-59A7-4278-9C7E-B5FC6498B513}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="BossPhases" ID="{F0DE1645-448B-48F6-BCE9-BA797937B52B}">
+					<ChildrenList>
+						<State Name="None" ID="{A3ACFA85-B024-43F1-BBAF-65B789D82752}"/>
+						<State Name="Phase3" ID="{2A6DF415-45DD-4074-83CD-BBDBB714A40E}"/>
+						<State Name="Phase2" ID="{45BE712E-F55A-4239-A01B-83048732132A}"/>
+						<State Name="Phase1" ID="{4FA6EA98-F43C-4004-A578-732B5599AA2E}"/>
+						<State Name="PreBattle" ID="{E86CA82E-40B9-4922-8365-7689CBA58A2E}"/>
+						<State Name="PostBattle" ID="{4CAE0255-085D-4F11-B189-2BC6FCD2D865}"/>
+						<State Name="Trans_Phase2To3" ID="{E8C9519D-DDBC-4439-BD66-EE99CBE933AA}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="Intensity" ID="{91C569B6-6888-456E-8F4E-AE4680291254}">
+					<ChildrenList>
+						<State Name="None" ID="{3E04D155-EE56-4297-B051-6A36E19E21C0}"/>
+						<State Name="Level1" ID="{B58AD46F-6956-4898-941F-BD6130EB862D}"/>
+						<State Name="Level2" ID="{55BF148B-8582-4909-A35E-E69E231E53AF}"/>
+						<State Name="Level3" ID="{11DC9613-F5E7-4B47-8EAF-A16C1B7A2985}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>

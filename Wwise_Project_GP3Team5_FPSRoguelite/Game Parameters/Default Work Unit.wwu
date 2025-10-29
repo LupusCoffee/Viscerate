@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D85DA7BA-E6B4-4010-AE7A-AE9AAA65D374}" SchemaVersion="123">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{D85DA7BA-E6B4-4010-AE7A-AE9AAA65D374}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="JumpVolumeRTPC" ID="{1D15419F-E9E2-4EFC-AE2D-4C3480F4A969}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="20"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="FootOffset" ID="{B0F3401A-E092-45C8-B86F-18774993CDCD}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Min" Type="Real64" Value="-100"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SFX_Volume_RTPC" ID="{5721C8F2-3B7D-4814-8333-35FF356F003D}">
+					<PropertyList>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+						<Property Name="SlewRateDown" Type="Real64" Value="100"/>
+						<Property Name="SlewRateUp" Type="Real64" Value="100"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="ReloadSpeed" ID="{8345161B-BAB9-456C-8BDB-FC178D7A571D}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="1"/>
+						<Property Name="Max" Type="Real64" Value="4"/>
+						<Property Name="Min" Type="Real64" Value="1"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="EnemyRangedVolumeRTPC" ID="{B3577AF6-0CA3-45B5-8E5F-6B24CB1D4386}"/>
+				<GameParameter Name="GameplayPlaybackSpeed" ID="{A98AD9A6-D242-4ED3-8F3C-1E3C7D092E9F}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Death" ID="{4C6F807D-1BBE-4BD6-8F23-3E37EF296925}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

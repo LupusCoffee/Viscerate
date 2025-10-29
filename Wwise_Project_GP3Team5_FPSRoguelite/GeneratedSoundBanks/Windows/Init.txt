@@ -1,0 +1,84 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	574587799	GameplayStates			\Default Work Unit\GameplayStates	
+	851884670	BossPhases			\Default Work Unit\BossPhases	
+	2470328564	Intensity			\Default Work Unit\Intensity	
+	3597970659	SectorType			\Default Work Unit\SectorType	
+	4069290704	PlayerStates			\Default Work Unit\PlayerStates	
+
+State	ID	Name	State Group			Notes
+	717651098	InBattle	GameplayStates			
+	748895195	None	GameplayStates			
+	2424605936	RevivedFromDeath	GameplayStates			
+	2573275856	BetweenBattles	GameplayStates			
+	2701694484	PreFirstBattle	GameplayStates			
+	748895195	None	BossPhases			
+	2885025713	PostBattle	BossPhases			
+	2967361734	PreBattle	BossPhases			
+	3630028968	Phase2	BossPhases			
+	3630028969	Phase3	BossPhases			
+	3630028971	Phase1	BossPhases			
+	748895195	None	Intensity			
+	2678230380	Level3	Intensity			
+	2678230381	Level2	Intensity			
+	2678230382	Level1	Intensity			
+	251412225	Shop	SectorType			
+	514064485	Fight	SectorType			
+	748895195	None	SectorType			
+	1189762416	Challenge	SectorType			
+	1464097230	Elite	SectorType			
+	1560169506	Boss	SectorType			
+	2656882895	Entrance	SectorType			
+	3099787076	Choice	SectorType			
+	3284038070	Treasure	SectorType			
+	340271938	Walking	PlayerStates			
+	748895195	None	PlayerStates			
+	3863236874	Running	PlayerStates			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	504532776	Brick			\Factory Acoustic Textures\Textures\Brick	
+	513139656	Mountain			\Factory Acoustic Textures\Textures\Mountain	
+	779278001	Death			\Default Work Unit\Death	
+	841620460	Concrete			\Factory Acoustic Textures\Textures\Concrete	
+	1755085759	Wood_Deep			\Factory Acoustic Textures\Textures\Wood_Deep	
+	1873957695	Anechoic			\Factory Acoustic Textures\Textures\Anechoic	
+	1970351858	Fabric			\Factory Acoustic Textures\Textures\Fabric	
+	2058049674	Wood			\Factory Acoustic Textures\Textures\Wood	
+	2412606308	Carpet			\Factory Acoustic Textures\Textures\Carpet	
+	2637588553	Tile			\Factory Acoustic Textures\Textures\Tile	
+	2928161104	Curtains			\Factory Acoustic Textures\Textures\Curtains	
+	3195498748	Cork_Tiles			\Factory Acoustic Textures\Textures\Cork_Tiles	
+	3670307564	Drywall			\Factory Acoustic Textures\Textures\Drywall	
+	4168643977	Acoustic_Banner			\Factory Acoustic Textures\Textures\Acoustic_Banner	
+	4262522749	Wood_Bright			\Factory Acoustic Textures\Textures\Wood_Bright	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	89505537	Gameplay			\Default Work Unit\Master Audio Bus\Music\Gameplay	
+	393239870	SFX			\Default Work Unit\Master Audio Bus\SFX	
+	2607556080	Menu			\Default Work Unit\Master Audio Bus\Music\Menu	
+	3545700988	Reverbs			\Default Work Unit\Master Audio Bus\Reverbs	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+	3991942870	Music			\Default Work Unit\Master Audio Bus\Music	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	713734799	RoomVerb_Medium			\Default Work Unit\Master Audio Bus\Reverbs\RoomVerb_Medium	
+	2099197608	RoomVerb_Big			\Default Work Unit\Master Audio Bus\Reverbs\RoomVerb_Big	
+	2113258712	ZonghaoLevel1			\Default Work Unit\Master Audio Bus\Reverbs\ZonghaoLevel1	
+	2820219057	OutsideVerb			\Default Work Unit\Master Audio Bus\Reverbs\OutsideVerb	
+	3500829203	ChurchVerb_01			\Default Work Unit\Master Audio Bus\Reverbs\ChurchVerb_01	
+	3963172074	PhoneboothVerb			\Default Work Unit\Master Audio Bus\Reverbs\PhoneboothVerb	
+	4031502839	RoomVerb_Small			\Default Work Unit\Master Audio Bus\Reverbs\RoomVerb_Small	
+	4262332367	ChurchVerb			\Default Work Unit\Master Audio Bus\Reverbs\ChurchVerb	
+
+Effect plug-ins	ID	Name	Type				Notes
+	48620415	Have_U_Ever_Been_Outside	Wwise RoomVerb			
+	602546716	Room_Large	Wwise RoomVerb			
+	1990128658	Room_Medium	Wwise RoomVerb			
+	2662085913	Large_Church1	Wwise Matrix Reverb			
+	2849147824	Medium	Wwise RoomVerb			
+	2995775460	Room_Small	Wwise RoomVerb			
+	3407225994	Phone_Booth	Wwise RoomVerb			
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+

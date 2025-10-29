@@ -1,0 +1,354 @@
+Event	ID	Name			Wwise Object Path	Notes
+	6532376	Play_EnemyFootstep			\Default Work Unit\SFX\Play_EnemyFootstep	
+	77672503	Play_ReloadCylinderDrop_Shotgun			\Default Work Unit\SFX\Play_ReloadCylinderDrop_Shotgun	
+	104315339	Play_ModuleRip			\Default Work Unit\SFX\Play_ModuleRip	
+	113242507	Play_Windup			\Default Work Unit\SFX\Play_Windup	
+	140749424	Play_BulletImpact			\Default Work Unit\SFX\Play_BulletImpact	
+	207818496	Play_GunShotCrossfade_Pistol			\Default Work Unit\SFX\Play_GunShotCrossfade_Pistol	
+	297129414	Play_Playlist_Menu			\Default Work Unit\Music\Play_Playlist_Menu	
+	347552464	Play_ReloadImpact_Shotgun			\Default Work Unit\SFX\Play_ReloadImpact_Shotgun	
+	410864817	Play_EnterRoom			\Default Work Unit\SFX\Play_EnterRoom	
+	417532948	Play_SMG_R_Eject			\Default Work Unit\SFX\Play_SMG_R_Eject	
+	536317339	Play_PoiseBreak			\Default Work Unit\SFX\Play_PoiseBreak	
+	612959339	Play_FireballImpact			\Default Work Unit\SFX\Play_FireballImpact	
+	658862086	Play_PlayerLand			\Default Work Unit\SFX\Play_PlayerLand	
+	694086993	Play_Lunge_Stomach			\Default Work Unit\SFX\Play_Lunge_Stomach	
+	768367848	Play_drone_church2			\Default Work Unit\SFX\Play_drone_church2	
+	768367851	Play_drone_church1			\Default Work Unit\SFX\Play_drone_church1	
+	796264105	Play_transition_effect			\Default Work Unit\SFX\Play_transition_effect	
+	844511127	Play_ExitRoom			\Default Work Unit\SFX\Play_ExitRoom	
+	940820101	Play_Boss_Laser_01			\Default Work Unit\SFX\Play_Boss_Laser_01	
+	950224681	Play_EnemyGunShot1			\Default Work Unit\SFX\Play_EnemyGunShot1	
+	979988297	Play_CoinCollect			\Default Work Unit\SFX\Play_CoinCollect	
+	983167327	Stop_GunReload_Full			\Default Work Unit\SFX\Stop_GunReload_Full	
+	1029599890	Play_GunShotOne_Pistol			\Default Work Unit\SFX\Play_GunShotOne_Pistol	
+	1047689829	Play_EnemySpawnPortal			\Default Work Unit\SFX\Play_EnemySpawnPortal	
+	1119707372	Play_ElementalErosion			\Default Work Unit\SFX\Play_ElementalErosion	
+	1125360191	Play_ModulePlace			\Default Work Unit\SFX\Play_ModulePlace	
+	1174961195	Play_DeathMarkerSFX			\Default Work Unit\SFX\Play_DeathMarkerSFX	
+	1339559671	Play_UI_Hover			\Default Work Unit\SFX\Play_UI_Hover	
+	1465532298	Play_Boss_AOE_Blast			\Default Work Unit\SFX\Play_Boss_AOE_Blast	
+	1469425783	Play_ReloadWindup_Shotgun			\Default Work Unit\SFX\Play_ReloadWindup_Shotgun	
+	1498309477	Stop_EnemyOnFireLoop			\Default Work Unit\SFX\Stop_EnemyOnFireLoop	
+	1506604347	Play_ReloadImpact			\Default Work Unit\SFX\Play_ReloadImpact	
+	1588810716	Play_PunchTelegraphSwing			\Default Work Unit\SFX\Play_PunchTelegraphSwing	
+	1698791688	Play_Boss_AOE_Charge			\Default Work Unit\SFX\Play_Boss_AOE_Charge	
+	1699062226	Play_Lunge_Claws			\Default Work Unit\SFX\Play_Lunge_Claws	
+	1745634754	Play_ElementalIce			\Default Work Unit\SFX\Play_ElementalIce	
+	1874897627	Play_KillGore			\Default Work Unit\SFX\Play_KillGore	
+	1927031969	Play_PlayerDash			\Default Work Unit\SFX\Play_PlayerDash	
+	2006451445	Play_ElementalFire			\Default Work Unit\SFX\Play_ElementalFire	
+	2095710408	Play_ReloadCylinderDrop			\Default Work Unit\SFX\Play_ReloadCylinderDrop	
+	2141083693	Play_Boss_Heart_Pump			\Default Work Unit\SFX\Play_Boss_Heart_Pump	
+	2244506081	Play_UI_Cancel			\Default Work Unit\SFX\Play_UI_Cancel	
+	2278583241	Play_womb2			\Default Work Unit\SFX\Play_womb2	
+	2302271445	Play_JumpPad			\Default Work Unit\SFX\Play_JumpPad	
+	2308898091	Play_KickSuperImpact			\Default Work Unit\SFX\Play_KickSuperImpact	
+	2417218575	Play_SMG_R_Impact			\Default Work Unit\SFX\Play_SMG_R_Impact	
+	2477713992	Stop_Ambience			\Default Work Unit\SFX\Stop_Ambience	
+	2508918835	Stop_Boss_Heart_Pump			\Default Work Unit\SFX\Stop_Boss_Heart_Pump	
+	2560971550	Play_ConsumeUpgrade2			\Default Work Unit\SFX\Play_ConsumeUpgrade2	
+	2701478992	Play_PunchImpact			\Default Work Unit\SFX\Play_PunchImpact	
+	2712888427	Stop_Switch_Gameplay			\Default Work Unit\Music\Stop_Switch_Gameplay	
+	2790309903	Stop_PlayerDash			\Default Work Unit\SFX\Stop_PlayerDash	
+	2829586214	Play_KickImpact			\Default Work Unit\SFX\Play_KickImpact	
+	2874489169	SetDeathRTPC_Max			\Default Work Unit\RTPCs\SetDeathRTPC_Max	
+	2908459545	Play_ElementalShock			\Default Work Unit\SFX\Play_ElementalShock	
+	2939927259	Stop_Boss_Laser			\Default Work Unit\SFX\Stop_Boss_Laser	
+	2999730954	Stop_Boss_AOE_Charge			\Default Work Unit\SFX\Stop_Boss_AOE_Charge	
+	3008710063	SetDeathRTPC_Min			\Default Work Unit\RTPCs\SetDeathRTPC_Min	
+	3022734157	Play_UI_Confirm			\Default Work Unit\SFX\Play_UI_Confirm	
+	3049745519	Play_HealPlaceholder			\Default Work Unit\SFX\Play_HealPlaceholder	
+	3054792456	Play_ReloadWindup			\Default Work Unit\SFX\Play_ReloadWindup	
+	3077976863	Play_Boss_EarthShatter			\Default Work Unit\SFX\Play_Boss_EarthShatter	
+	3087740653	Play_FootstepSwitchContainer			\Default Work Unit\SFX\Play_FootstepSwitchContainer	
+	3194489940	Play_GoblinScream			\Default Work Unit\SFX\Play_GoblinScream	
+	3252114843	Stop_womb2			\Default Work Unit\SFX\Stop_womb2	
+	3271000828	Play_Boss_Jump			\Default Work Unit\SFX\Play_Boss_Jump	
+	3315861254	Stop_Boss_Charge_Laser			\Default Work Unit\SFX\Stop_Boss_Charge_Laser	
+	3339544747	Play_PlayerMelee			\Default Work Unit\SFX\Play_PlayerMelee	
+	3469657123	Play_ModuleDenied			\Default Work Unit\SFX\Play_ModuleDenied	
+	3654905328	Play_GunFullReload			\Default Work Unit\SFX\Play_GunFullReload	
+	3705262296	Play_CriticalHitTry5000			\Default Work Unit\SFX\Play_CriticalHitTry5000	
+	3720412956	Play_RedBarrelExplosion			\Default Work Unit\SFX\Play_RedBarrelExplosion	
+	3751207316	Play_HitMarkerSFX			\Default Work Unit\SFX\Play_HitMarkerSFX	
+	3817990921	Play_PlayerJump			\Default Work Unit\SFX\Play_PlayerJump	
+	3824958640	Play_dnb_jungle_try_900			\Default Work Unit\SFX\Play_dnb_jungle_try_900	
+	3873601836	Play_SMG_R_Windup			\Default Work Unit\SFX\Play_SMG_R_Windup	
+	3894336514	Play_Boss_GroundSlam			\Default Work Unit\SFX\Play_Boss_GroundSlam	
+	3895691367	Play_EnemyOnFireLoop			\Default Work Unit\SFX\Play_EnemyOnFireLoop	
+	4043279076	Stop_Playlist_Menu			\Default Work Unit\Music\Stop_Playlist_Menu	
+	4089227161	Play_Boss_Laser			\Default Work Unit\SFX\Play_Boss_Laser	
+	4140804279	Play_drone_factory			\Default Work Unit\SFX\Play_drone_factory	
+	4231966784	Play_Boss_Charge_Laser			\Default Work Unit\SFX\Play_Boss_Charge_Laser	
+	4268535405	Play_Switch_Gameplay			\Default Work Unit\Music\Play_Switch_Gameplay	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	466066820	FootstepSurface			\Default Work Unit\FootstepSurface	
+	1011689332	ImpactSurface			\Default Work Unit\ImpactSurface	
+	1613795745	GunType			\Default Work Unit\GunType	
+
+Switch	ID	Name	Switch Group			Notes
+	1216965916	Stone	FootstepSurface			
+	1240531277	WoodBridge	FootstepSurface			
+	1368087076	WoodBasic	FootstepSurface			
+	2473969246	Metal	FootstepSurface			
+	2741059804	NoSurface_Air	FootstepSurface			
+	4248645337	Grass	FootstepSurface			
+	1153642577	Flesh	ImpactSurface			
+	2195636714	Dirt	ImpactSurface			
+	2473969246	Metal	ImpactSurface			
+	51683977	Shotgun	GunType			
+	324443136	Pistol	GunType			
+	510683180	SMG	GunType			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	574587799	GameplayStates			\Default Work Unit\GameplayStates	
+	851884670	BossPhases			\Default Work Unit\BossPhases	
+	3597970659	SectorType			\Default Work Unit\SectorType	
+
+State	ID	Name	State Group			Notes
+	717651098	InBattle	GameplayStates			
+	748895195	None	GameplayStates			
+	2573275856	BetweenBattles	GameplayStates			
+	2701694484	PreFirstBattle	GameplayStates			
+	748895195	None	BossPhases			
+	2885025713	PostBattle	BossPhases			
+	2940792693	Trans_Phase2To3	BossPhases			
+	2967361734	PreBattle	BossPhases			
+	3630028968	Phase2	BossPhases			
+	3630028969	Phase3	BossPhases			
+	3630028971	Phase1	BossPhases			
+	251412225	Shop	SectorType			
+	514064485	Fight	SectorType			
+	748895195	None	SectorType			
+	1189762416	Challenge	SectorType			
+	1464097230	Elite	SectorType			
+	1560169506	Boss	SectorType			
+	2656882895	Entrance	SectorType			
+	3099787076	Choice	SectorType			
+	3284038070	Treasure	SectorType			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	779278001	Death			\Default Work Unit\Death	
+	1895062634	JumpVolumeRTPC			\Default Work Unit\JumpVolumeRTPC	
+	2654583815	SFX_Volume_RTPC			\Default Work Unit\SFX_Volume_RTPC	
+	3116026132	FootOffset			\Default Work Unit\FootOffset	
+	3793509843	ReloadSpeed			\Default Work Unit\ReloadSpeed	
+
+Modulator Envelope	ID	Name			Wwise Object Path	Notes
+	161694729	Modulator Envelope (Custom)				
+	182559030	Modulator Envelope (Custom)				
+
+Modulator Time	ID	Name			Wwise Object Path	Notes
+	323948505	Modulator Time (Custom)				
+	466857051	Modulator Time (Custom)				
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	3545700988	Reverbs			\Default Work Unit\Master Audio Bus\Reverbs	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	713734799	RoomVerb_Medium			\Default Work Unit\Master Audio Bus\Reverbs\RoomVerb_Medium	
+	2099197608	RoomVerb_Big			\Default Work Unit\Master Audio Bus\Reverbs\RoomVerb_Big	
+	2113258712	ZonghaoLevel1			\Default Work Unit\Master Audio Bus\Reverbs\ZonghaoLevel1	
+	2820219057	OutsideVerb			\Default Work Unit\Master Audio Bus\Reverbs\OutsideVerb	
+	3500829203	ChurchVerb_01			\Default Work Unit\Master Audio Bus\Reverbs\ChurchVerb_01	
+	4031502839	RoomVerb_Small			\Default Work Unit\Master Audio Bus\Reverbs\RoomVerb_Small	
+	4262332367	ChurchVerb			\Default Work Unit\Master Audio Bus\Reverbs\ChurchVerb	
+
+Effect plug-ins	ID	Name	Type				Notes
+	48620415	Have_U_Ever_Been_Outside	Wwise RoomVerb			
+	117157013	Time Stretch (Custom)	Wwise Time Stretch			
+	602546716	Room_Large	Wwise RoomVerb			
+	676368029	Compressor (Custom)	Wwise Compressor			
+	777635590	Time Stretch (Custom)	Wwise Time Stretch			
+	804210493	Parametric EQ (Custom)	Wwise Parametric EQ			
+	935848361	Compressor (Custom)	Wwise Compressor			
+	955891452	Parametric EQ (Custom)	Wwise Parametric EQ			
+	1990128658	Room_Medium	Wwise RoomVerb			
+	2135883084	Nasty_Radio	Wwise Peak Limiter			
+	2662085913	Large_Church1	Wwise Matrix Reverb			
+	2849147824	Medium	Wwise RoomVerb			
+	2995775460	Room_Small	Wwise RoomVerb			
+	3043085106	High_Impact	Wwise Compressor			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	7430961	drone_factory	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\A1\{A1895018-CCCB-F2ED-B0F4-1779DFB0CE0F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Ambience\Ambience\drone_factory		16371856
+	8537503	EnemyGunshot2-001	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\89\{89295333-E369-D5F2-54F8-7B74C84730EF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\EnemyGunshot2-001		176496
+	25749443	footsteps_layer_metal (2)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\77\{7799B317-A0F5-2B5E-B7B9-40FCBF0D1DAC}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\MetalLayer\footsteps_layer_metal (2)		94644
+	30299201	ConsumeUpgrade2	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\01\{01B0B21A-4F62-5CCE-27C8-3A1B6C0DC140}.wem		\Actor-Mixer Hierarchy\Default Work Unit\UI\UI\ConsumeUpgrade2		793896
+	31099180	ElementalErosion	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\6C\{6C4E5F5D-50EB-8F6D-2C03-2886E173BAC0}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ElementalAddons\ElementalErosion		352896
+	36965915	KickImpact	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\73\{73F559FA-8558-AFB5-AD10-8EEF82CBB445}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\KickImpact		176496
+	40760946	bass3	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\88\{8886E3FD-CA70-E945-3356-6AE4D08633E7}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bass3\bass3		585712
+	48206697	footsteps_layer_woodbridge (5)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\34\{34A5004B-FAD5-5302-B4A6-06A55418D5A4}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Bridge\footsteps_layer_woodbridge (5)		112756
+	59641134	ShotgunBlastSFX	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\A6\{A6A76103-B5DD-FF82-F91E-1B85599A4125}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\GunshotPrimary\ShotgunBlastSFX		176496
+	72494209	bassaaaaaaaaa6	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\A1\{A1B682CA-EEE4-E195-75C8-11D3DDE43857}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa6\bassaaaaaaaaa6		596348
+	80469715	DashWindLoop	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\BF\{BF0806A7-291F-E7F3-1760-833802C2F3AA}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\PlayerMiscMovement\PlayerDash\DashWindLoop		705744
+	81924325	bassaaaaaaaaa	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\81\{81740A9E-33E0-80FB-9CAE-D0C1920B63C1}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa\bassaaaaaaaaa		693560
+	85807202	footsteps_layer_forest (4)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\07\{07CECD32-B4BE-F67F-1A3C-8DE55555D32F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\GrassLayer\footsteps_layer_forest (4)		247420
+	87232919	footstep_laye_stone (1)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\66\{661714EB-2025-CFC6-0689-BA3F80BC309D}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\StoneLayer\footstep_laye_stone (1)		127720
+	90290828	KickSuperImpact	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\C0\{C0AAC2F2-A348-40B0-B6E6-73A9418BB746}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\KickSuperImpact		352896
+	91480987	BulletImpactMetal_BW_54462	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\B6\{B6660463-0825-D275-1B61-E72EE3551F6A}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\BulletImpact\MetalImpact\BulletImpactMetal_BW_54462		118880
+	94393119	footsteps_layer_forest (6)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\D7\{D7560F29-9766-647F-79F7-5106ED6DFAAF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\GrassLayer\footsteps_layer_forest (6)		263168
+	97716190	intro	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\FA\{FA546997-DB81-3B18-420E-078714FD5AD1}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Boss\Playlist_Phase1\intro\intro		1060144
+	114497378	ReloadWindup_Shotgun	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F9\{F95A79AC-A63A-0406-D4D3-53A11D4A2C1C}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ReloadSounds\ReloadWindup_Shotgun		493872
+	116304604	EnemyOnFireLoop	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\44\{4485FB5F-7B12-08E2-D82B-BFC1A2CFAD9A}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\EnemyOnFireLoop		2822496
+	120437679	BulletImpactDirt_BW_54414	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\B9\{B94EF7D6-3369-7D1E-61D2-664661EC7D3B}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\BulletImpact\DirtImpact\BulletImpactDirt_BW_54414		160864
+	127518711	footsteps_wood_layer (5)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\45\{45732621-4304-442B-E97A-A98C59AFBB13}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Basic\footsteps_wood_layer (5)		101732
+	128385222	GunShotZeroAlt	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\30\{30A94747-C31F-F9C2-2F3D-19C78C0E4B8E}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\GunshotAlternate\GunShotAltBlend_Pistol\GunShotZeroAlt		183192
+	129383354	footstep_laye_stone (5)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\55\{556F19D8-C567-06F1-7222-7B0FEFD5FC08}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\StoneLayer\footstep_laye_stone (5)		131656
+	133095934	dnb jungle try 900	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F1\{F1201E4A-D013-D42B-377B-CD599B051616}.wem		\Actor-Mixer Hierarchy\Default Work Unit\World\TestEvents\dnb jungle try 900		1014180
+	134334499	KCB Part 1 (Intro)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\CB\{CBCC55BB-D014-3DD0-5B04-14E41B1AB238}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_PreFirstBattle\KCB Part 1 (Intro)\KCB Part 1 (Intro)		4287332
+	146364276	footstep_laye_stone (7)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F9\{F9B44E57-2929-C4CB-ADCE-28CF40C88428}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\StoneLayer\footstep_laye_stone (7)		132444
+	154525871	Boss GroundSlam	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\51\{517DC80E-5FEA-76E5-1EF4-F00A883BD1A7}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Boss\Boss GroundSlam		1209744
+	160502478	footsteps_layer_metal (5)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\FE\{FE8CBE3F-0B33-CB7B-D550-28C9F7A4F087}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\MetalLayer\footsteps_layer_metal (5)		80468
+	165023208	UI_Cancel_Option1	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\43\{4313B160-82A6-308E-0461-FE3074EBE4F8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\UI\UI\UI_Cancel_Option1		352896
+	169015852	footsteps_layer_metal (7)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\6C\{6C04BD3F-6D4F-2992-A316-9A0E09222673}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\MetalLayer\footsteps_layer_metal (7)		84408
+	170067128	bassaaaaaaaaa8-2	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\30\{3056C2B5-E27B-3043-8EAA-7C100CB04427}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa8-2\bassaaaaaaaaa8-2		730016
+	170555440	KCB Amen Break	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\2C\{2C7E8635-5B54-7AD9-2831-3111C153BC51}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\KCB Amen Break\KCB Amen Break		2143740
+	170769348	PlayerJump	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\33\{33135711-1ED8-6ED9-2CBD-C7ABF9FA0759}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\PlayerMiscMovement\PlayerJump		176496
+	178284808	footstep_laye_stone (9)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\0D\{0D24778A-06AF-6584-0364-0BB5D4C8A70F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\StoneLayer\footstep_laye_stone (9)		133232
+	201690493	GunShotZero	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\EF\{EF5B9C30-7D1D-995F-D22E-A4E311EF1602}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\GunshotPrimary\GunshotZero_Pistol\GunShotZero		183192
+	204351671	MonsterStep3	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\37\{376A30EC-9340-7C73-F4DA-CB1E55721159}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Footsteps\EnemyFootstep\MonsterStep3		176496
+	216330076	CNB Part 2__808 [lost]	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\ED\{ED18513C-6ADB-C8E5-D149-075BC0E8DFF7}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Boss\Playlist_Phase2\Part1_02\CNB Part 2__808 [lost]		7786076
+	216979150	ShotgunAlternate	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\CD\{CD63B019-7F01-2D6E-EFE4-25241F84A86E}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\GunshotAlternate\ShotgunAlternate		352896
+	228723974	ReloadImpact_Shotgun	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\0B\{0B443415-93F7-9674-1961-3B07F5CAD2C0}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ReloadSounds\ReloadImpact_Shotgun		493872
+	230074519	footsteps_layer_woodbridge (2)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\73\{7331734A-36A9-9B29-94DC-5DA3973CCC17}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Bridge\footsteps_layer_woodbridge (2)		112756
+	231091633	bassaaaaaaaaa6-2	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\47\{47E3C4A3-E33A-5F52-C806-C84AC8C7571F}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa6-2\bassaaaaaaaaa6-2		596348
+	238772406	GoblinScream-001	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\26\{2668ABCE-06E2-0589-6172-48D881203536}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\Melee\Screams\GoblinScream\GoblinScream-001		233192
+	240975423	extra bass	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\34\{34CAD43F-6A37-A681-59AE-E65991BF7480}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\extra bass\extra bass		589512
+	242114059	BulletImpactFlesh_BW_54431	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\DB\{DB5FF4DB-F990-DA99-A431-E550FC91599D}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\BulletImpact\FleshImpact\BulletImpactFlesh_BW_54431		113760
+	252924683	footsteps_wood_layer (4)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\84\{8426197D-DF5D-4EFF-2B46-BEB1B5C015FE}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Basic\footsteps_wood_layer (4)		115120
+	274194766	Boss Jump	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\40\{40C4997C-24A3-4709-10E0-CDF45E7CE3D6}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Boss\Boss Jump		604944
+	292791617	footsteps_wood_layer (10)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\BE\{BE0C528A-67A0-EFA0-09D2-402B8C793913}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Basic\footsteps_wood_layer (10)		116696
+	302502206	footsteps_layer_forest (5)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\08\{08E787BC-AAFD-8979-1B83-7DD6CC583595}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\GrassLayer\footsteps_layer_forest (5)		281280
+	307300649	EnterRoom	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\EF\{EF19E0F6-1FB0-C11D-F577-F5EEC450334B}.wem		\Actor-Mixer Hierarchy\Default Work Unit\World\SectionTransition\EnterRoom		441096
+	308135640	Blood Harvest Main Concep	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F3\{F3E5891D-5CD0-77A9-C192-5B45ED96DEA9}.wem		\Interactive Music Hierarchy\Default Work Unit\Playlist_Menu\Blood Harvest Main Concep\Blood Harvest Main Concep		18731616
+	355422601	footsteps_layer_woodbridge (7)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\10\{107DD0A9-0FA2-F046-5365-1E4C01EA9304}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Bridge\footsteps_layer_woodbridge (7)		118268
+	357778280	HitMarkerSFX	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\55\{55C645A6-F1D6-B45D-2701-44B6793E3D15}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\ReaperTransfers\HitMarkerSFX		19432
+	359846762	CNB Part 2__Kick	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\85\{85448A84-3FA1-555D-5A3F-AB6BF18117C7}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Boss\Playlist_Phase1\CNB Part 2__Kick - 1\CNB Part 2__Kick		7786076
+	369180388	footstep_laye_stone (8)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\50\{509740AC-05C6-C074-4A73-99B418A1CC14}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\StoneLayer\footstep_laye_stone (8)		127720
+	374687495	Boss AOE Charge	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\8D\{8D5B4949-9C28-DAF9-88FA-64C4D48CAA41}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Boss\Boss AOE Charge		2419344
+	375824617	womb2	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\6B\{6B267B6D-B3D5-0BD9-B56B-2144642E6310}.wem		\Actor-Mixer Hierarchy\Default Work Unit\UI\UI\womb2		14968944
+	379004362	JumpPad	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\7B\{7BC7EDCE-6DE4-1020-2D51-D766BCC57D6C}.wem		\Actor-Mixer Hierarchy\Default Work Unit\World\Generic\JumpPad		302544
+	381211509	footsteps_layer_metal (8)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F7\{F7267F2B-6762-42DF-3C10-81242485597C}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\MetalLayer\footsteps_layer_metal (8)		92280
+	382485419	MonsterStep2	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\65\{65A8E321-89F4-267D-E4A7-9268D96ABFF3}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Footsteps\EnemyFootstep\MonsterStep2		176496
+	387589181	SMG Alt	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\EF\{EF78BA3A-258E-4897-2AEA-745C663DF7C3}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\GunshotAlternate\SMG Alt		352896
+	387658523	bassaaaaaaaaa7	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\17\{1750A09F-318E-673E-C3E9-9A1937879C48}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa7\bassaaaaaaaaa7		589512
+	388675523	GoblinScream-004	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\D8\{D8189A85-0A5A-8634-B1D9-50A0C195B4CE}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\Melee\Screams\GoblinScream\GoblinScream-004		157344
+	390435074	PlayerLand_HeavyASL	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\BF\{BFF08BA3-49D9-7046-D08D-A489FFC37C1D}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\PlayerMiscMovement\PlayerLand_HeavyASL		624192
+	397394937	Smg lighter sound	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\31\{31EFFF1E-A8F4-6F0A-01F9-72E430FA2079}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\GunshotPrimary\Smg lighter sound		176496
+	412934620	footsteps_layer_forest (3)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\34\{34D738C6-3451-86A9-EEB8-29D772CB79A5}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\GrassLayer\footsteps_layer_forest (3)		256868
+	417816780	Boss Heart Pump	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\BF\{BFA44E0B-3961-7E39-A595-EFDC49D0CB03}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Boss\Boss Heart Pump		6048144
+	428813141	footstep_laye_stone (4)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\2A\{2A940DFC-3FAA-039E-C189-2D8BECAEA3BD}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\StoneLayer\footstep_laye_stone (4)		129296
+	449811972	footsteps_layer_forest (7)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\57\{5709670F-64E8-10C9-7608-8EA14ED6D485}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\GrassLayer\footsteps_layer_forest (7)		282068
+	453643491	PunchTelegraph	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\B6\{B603BDF8-5E06-5566-9861-38C8E8DFF398}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\PunchTelegraph		352896
+	460336738	KCB Amen Break	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\AA\{AAAC2A8C-F199-8B84-FE33-EAD3499B668B}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_ToBossTransition\KCB Amen Break		8574524
+	465596775	GoblinScream-003	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\6C\{6CF8B891-701F-C44D-303F-372A675A5DE8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\Melee\Screams\GoblinScream\GoblinScream-003		705696
+	472843539	footsteps_wood_layer (9)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\56\{56237D1B-CABD-251E-AF43-C1A58AA97206}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Basic\footsteps_wood_layer (9)		120632
+	476595398	ModuleRip	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\06\{0692859C-5151-61A3-FB6D-19E9158E4E32}.wem		\Actor-Mixer Hierarchy\Default Work Unit\UI\UI\ModuleRip\ModuleRip		88296
+	478274575	footsteps_layer_woodbridge (8)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\46\{46C9D6B4-DE45-095A-9BAF-FF7704F2B551}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Bridge\footsteps_layer_woodbridge (8)		116696
+	490648583	bassaaaaaaaaa2	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\39\{39323688-7C9E-A77C-A8F2-9AC88424A7BB}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa2\bassaaaaaaaaa2		693560
+	490752953	AE Part 1	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\89\{89362160-8088-9C08-00AD-3D79E0165B97}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Playlist_Shop\AE Part 1\AE Part 1		12096144
+	491409675	BulletImpactMetal_BW_54466	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\BC\{BCD62641-ABBC-D696-CAC1-82A203CD4224}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\BulletImpact\MetalImpact\BulletImpactMetal_BW_54466		139360
+	492201904	DeathMarkerSFX	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\79\{7938C39B-D8E0-B7C8-9556-D4570F9ED23D}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\ReaperTransfers\DeathMarkerSFX		88296
+	494807046	footsteps_wood_layer (1)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\95\{95FF703A-072F-43D4-B0CD-8DBA05B7D83B}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Basic\footsteps_wood_layer (1)		108820
+	495276530	extra bass 2	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\79\{79508343-8533-8401-A0C0-A9AD49E8E705}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\extra bass 2\extra bass 2		591788
+	501375348	footsteps_layer_forest (1)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\BC\{BCCC6F23-80C3-DE02-228B-AC8BBA9523FC}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\GrassLayer\footsteps_layer_forest (1)		232456
+	503126295	bassaaaaaaaaa7-2	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\9D\{9D73F438-2B29-7D6B-9BC8-8349CAA66C51}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa7-2\bassaaaaaaaaa7-2		591788
+	513542968	bassaaaaaaaaa3	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\0D\{0D0C1FAF-AA29-1BFA-4774-117E5B383662}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa3\bassaaaaaaaaa3		585712
+	514831486	ModuleRipLight	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\88\{88918C41-C141-D6D4-4BE4-E90FA59E2D35}.wem		\Actor-Mixer Hierarchy\Default Work Unit\UI\UI\ModuleRip\ModuleRipLight		88296
+	521494092	Lunge_Stomach	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\59\{5924898E-A146-D268-B0FB-A65B8ECD71E9}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\Melee\Lunge_Stomach		131960
+	527851384	footsteps_wood_layer (2)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\46\{4612E499-5DB8-E550-23D6-EB63F8B32130}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Basic\footsteps_wood_layer (2)		116696
+	532218554	BulletImpactDirt_BW_54411	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\63\{63E4B7CF-DAC8-CDFB-557A-B25E7000EB68}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\BulletImpact\DirtImpact\BulletImpactDirt_BW_54411		94304
+	536003571	KCB Part 3	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\16\{162640D0-5DFA-8B15-BF8B-28A3F2930423}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_PreFirstBattle\KCB Part 3\KCB Part 3		8574524
+	555941076	UI_Hover_Option1	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\09\{09BA6D28-22E8-B8B8-A5CB-BF82D403908F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\UI\UI\UI_Hover_Option1		264696
+	556149764	Gore1-002	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F6\{F68AB118-6033-BB5B-DE52-9BA861CAB8D0}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\KillGore\Gore1-002		352896
+	562146865	KCB Part 2 (Intro w piano)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\FB\{FBB91C9D-F5AD-E85C-AF4C-88DA22073542}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_PreFirstBattle\KCB Part 2 (Intro w piano)\KCB Part 2 (Intro w piano)		8574524
+	575379622	ElementalFire	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\FE\{FEEFCF2D-18C9-46B1-2129-EADC6ED0D1DD}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ElementalAddons\ElementalFire		352896
+	580936043	bassaaaaaaaaa4	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\AC\{ACB0F194-5708-E4C5-6A0E-B4DB797BFF49}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa4\bassaaaaaaaaa4		585712
+	581888068	ExitRoom	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\50\{503B7BEB-7AAC-6B43-8E6D-03F172DB3525}.wem		\Actor-Mixer Hierarchy\Default Work Unit\World\SectionTransition\ExitRoom		359592
+	588222744	GunShotOneAlt	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\88\{8811676D-B2D6-781D-C9A5-6983AFFED1EF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\GunshotAlternate\GunShotAltBlend_Pistol\GunShotOneAlt		529296
+	588854449	FireballImpact	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\9E\{9E0164BF-E645-2587-3C11-9BC2525598AC}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\TakeDamage\FireballImpact		183192
+	592112525	footsteps_layer_woodbridge (1)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\59\{595A3D00-5FB6-AF6D-C668-E074C4C64FE0}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Bridge\footsteps_layer_woodbridge (1)		131656
+	593268442	footsteps_layer_forest (2)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\C5\{C531B89D-CC6A-18E4-F427-76156398B66E}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\GrassLayer\footsteps_layer_forest (2)		226156
+	602007151	Gore1	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\73\{73A160BD-BEEF-8D81-111F-8185BECA2B1A}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\KillGore\Gore1		352896
+	602036060	ReloadCylinderDrop_Shotgun	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\2C\{2C079A82-4A5D-A498-C50B-C7F1A87794D2}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ReloadSounds\ReloadCylinderDrop_Shotgun		493872
+	603560415	FootstepBase	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\07\{07BDB66E-BED4-73D2-B5BD-8328F93DBC68}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\FootstepBase		43280
+	607098020	footsteps_wood_layer (3)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\BB\{BB001FD9-A858-3179-82E0-06A10726603B}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Basic\footsteps_wood_layer (3)		106456
+	612578378	ElementalIce	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\CE\{CE29F294-931C-26EA-1328-68D3E0F78A93}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ElementalAddons\ElementalIce		352896
+	616373412	footsteps_wood_layer (7)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\56\{563B1F56-9D96-6B4F-62FB-F23CAA430451}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Basic\footsteps_wood_layer (7)		126144
+	647130858	ReloadWindup_Pistol	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\76\{76ED7431-3728-F5A0-2BE7-3AAAAAE5A0D7}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ReloadSounds\ReloadWindup_Pistol		352912
+	657313687	footsteps_layer_metal (3)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\D3\{D33C0084-B2AE-5BCC-1350-3EB61343C01F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\MetalLayer\footsteps_layer_metal (3)		82832
+	657316700	BulletImpactDirt_BW_54407	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\D6\{D68B622B-FEAE-3EAF-4CC2-DF2F6ABC1EC8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\BulletImpact\DirtImpact\BulletImpactDirt_BW_54407		188512
+	661203655	transition effect	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\BE\{BE1DDE5D-5062-A68E-F7C0-AE5509BB2E75}.wem		\Actor-Mixer Hierarchy\Default Work Unit\World\SectionTransition\transition effect		1209744
+	678680130	footstep_laye_stone (2)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\FC\{FCDF7050-CD17-B3B2-C7E3-B9F53B45B4B8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\StoneLayer\footstep_laye_stone (2)		127720
+	683318833	footsteps_wood_layer (8)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\C9\{C944EBF8-31FD-59D7-0F3A-539C570C6AE9}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Basic\footsteps_wood_layer (8)		126144
+	685018483	BulletImpactFlesh_BW_54440	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F5\{F50565CC-5A26-7F20-C0D0-7077B7AB8A11}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\BulletImpact\FleshImpact\BulletImpactFlesh_BW_54440		111472
+	685057588	footsteps_layer_woodbridge (10)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\04\{04F16DEB-B616-4055-1C01-D3F86683F39F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Bridge\footsteps_layer_woodbridge (10)		121420
+	689742926	Boss EarthShatter	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\1A\{1AAFA59C-D915-6F93-571F-8B19119BBD26}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Boss\Boss EarthShatter		1485368
+	697605563	footsteps_layer_metal (1)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\56\{56646594-F0D0-C916-D891-D463D5C1D9B2}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\MetalLayer\footsteps_layer_metal (1)		81256
+	712378804	footsteps_layer_woodbridge (6)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\82\{822BFBE8-8ACE-4D61-E441-500D112F09D8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Bridge\footsteps_layer_woodbridge (6)		113544
+	724369214	BulletImpactHead_BW_54457	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\18\{187F144A-BD78-B0B6-DE7D-0773FF4C2E3D}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\BulletImpact\FleshImpact\BulletImpactHead_BW_54457		189536
+	731339679	Boss Charge Laser	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\D6\{D66A0492-A543-C125-77B7-3B39B6AE22D2}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Boss\Boss Charge Laser		1209744
+	731822881	MonsterStep1	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\5E\{5E3533C0-86F4-1CC2-12D0-E8A22E083447}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Footsteps\EnemyFootstep\MonsterStep1		176496
+	737755253	Gore1-003	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\7E\{7EB91625-8605-EEAA-BDFB-AA8A86C02D87}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\KillGore\Gore1-003		352896
+	738574749	footsteps_layer_metal (6)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\6E\{6E5C9F88-8F43-934F-9868-359A43DD2AA0}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\MetalLayer\footsteps_layer_metal (6)		97008
+	739307082	KCB Part 5 (Drums low intensity)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\1D\{1D78C1EE-6D60-9EDE-6CA7-E22F52E95B67}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_InBattle\KCB Part 5 (Drums low intensity)\KCB Part 5 (Drums low intensity)		6430928
+	754046622	Lunge_Claws	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\AE\{AEC80FFD-DF50-4C57-88C1-25EB207621C5}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\Melee\Lunge_Claws		123876
+	759110968	Gore1-001	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\29\{29041839-9338-AD2A-DB9C-4A8C4C93A578}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\KillGore\Gore1-001		352896
+	772219031	GoblinScream	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\87\{87894828-824A-BF34-F8C3-53DC4117B48F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\Melee\Screams\GoblinScream\GoblinScream		705696
+	775244281	DashSoundTry1	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\30\{309EFA51-8890-1FB6-1886-80A949BE62D3}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\PlayerMiscMovement\PlayerDash\DashSoundTry1		176496
+	792367426	CNB Part 2__808 [lost]	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\38\{38B16C50-ECD8-D3E2-4251-8C450BFB4864}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Boss\Playlist_Transition_Phase2To3\Part1\CNB Part 2__808 [lost]		7786076
+	798484418	bassaaaaaaaaa5	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\AA\{AA5F0408-7827-0BDB-334C-08C245736D37}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa5\bassaaaaaaaaa5		585712
+	814358546	SMG_R_Windup	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\72\{72382090-0D2F-614D-39ED-2670F384EEE1}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ReloadSounds\SMG_R_Windup		441096
+	814391965	footsteps_layer_woodbridge (4)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\74\{74CCE068-B992-F915-E3C9-5D0795CE65B4}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Bridge\footsteps_layer_woodbridge (4)		111968
+	825699660	drone_church1	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\1E\{1E700DD0-FF7A-F9F0-6BBF-D53B8C444CCA}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Ambience\Ambience\drone_church1		41973904
+	826220444	footstep_laye_stone (3)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\66\{6635A8C6-A1DC-0303-F085-E6441AF1BDFD}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\StoneLayer\footstep_laye_stone (3)		254508
+	835816819	ReloadCylinderDrop_Pistol	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\6D\{6D0AF890-C824-63A5-76AB-AF200FAFD283}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ReloadSounds\ReloadCylinderDrop_Pistol		274452
+	851686882	BulletImpactMetal_BW_54458	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\23\{23684E3B-E8AE-4E97-91F3-DAC2D212B159}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\BulletImpact\MetalImpact\BulletImpactMetal_BW_54458		291936
+	851754865	KCB Part 4	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\6A\{6ACF0B98-105C-2E64-FD96-83085AC998A1}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_PreFirstBattle\KCB Part 4\KCB Part 4		7770676
+	854272354	footstep_laye_stone (6)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\98\{9843E69D-9F3D-D993-6008-7F3D0C5952A3}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\StoneLayer\footstep_laye_stone (6)		126932
+	861994767	KCB Part 7 (Drums higher intensity)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\59\{59327CF0-93AA-02D4-EC8A-9068ADA3347A}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_InBattle\KCB Part 7 - 1 (Drums higher intensity)\KCB Part 7 (Drums higher intensity)		6430928
+	862523505	GunReload_Full	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\D8\{D845008D-CCD8-37A0-84EC-334726D67541}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\GunReload_Full		441096
+	863934950	KCB Part 6 (Drums mid intensity)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\AB\{ABF12949-37E7-5EA4-BB0A-95E870E35D28}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_InBattle\KCB Part 6 - 1 (Drums mid intensity)\KCB Part 6 (Drums mid intensity)		6430928
+	867709917	GoblinScream-002	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\7F\{7F549F7B-DC86-349B-1D2E-37FC05E0628E}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\Melee\Screams\GoblinScream\GoblinScream-002		223468
+	871021425	JuicierKick	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\33\{33321F79-6E74-6345-B778-65D375F4BBD4}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\KickBlend\JuicierKick		88296
+	878478452	Boss Laser	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\3A\{3AC971BD-CE24-DF66-EF02-A227520FC547}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Boss\Boss Laser		2419344
+	879082318	Eery Chords Loop (87_5 bpm, 16 bars)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\9A\{9AEB46CD-C0E7-357C-8EA0-382B6D3D4468}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Boss\Playlist_Post\Eery Chords Loop (87_5 bpm, 16 bars)\Eery Chords Loop (87_5 bpm, 16 bars)		15483024
+	888266715	Windup	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\30\{30A60445-C2D5-5B62-7736-D3DAEC5FEFA9}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Attacks\Melee\Windup		169524
+	889340213	EnemySpawnPortal	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\4C\{4CE43695-D308-164B-C501-C92FEE682A40}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Spawn\EnemySpawnPortal		352896
+	891147047	ElementalShock	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F1\{F12BDCC2-5B83-B7B9-D4CB-3083CC3E7D95}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ElementalAddons\ElementalShock		176496
+	900242760	StunEnemyPoise2	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\26\{26AE68CE-A84F-B630-F36C-0A46E8633BA4}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\PlayerMiscMovement\StunEnemyPoise2		352896
+	900591038	footsteps_layer_woodbridge (9)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\0B\{0BC905C6-5BCB-36CD-A97D-999C8589060A}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Bridge\footsteps_layer_woodbridge (9)		115120
+	901201311	PunchImpact	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\63\{638DADB5-66AA-D31F-CF6F-6BE536A7EB10}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\TakeDamage\PunchImpact		183192
+	905339994	CNB Part 2__Drums	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F2\{F2CB6221-C157-0EFF-C958-87A37657D337}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Boss\Playlist_Phase1\Part2_03\CNB Part 2__Drums		7786076
+	915870335	bassaaaaaaaaa8	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F1\{F121C225-71CA-4973-607A-3469993982D4}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\bassaaaaaaaaa8\bassaaaaaaaaa8		766472
+	928906943	CoinCollect	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\76\{767B0546-FE7F-7A00-4196-6227B924F251}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\ReaperTransfers\CoinCollect		793896
+	932907698	footsteps_layer_woodbridge (3)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\4F\{4FB537BB-965E-DAD1-AB11-2F75BD808F5B}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Bridge\footsteps_layer_woodbridge (3)		123780
+	933426074	footsteps_layer_forest (9)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\41\{4107A31B-BE70-6AF5-6159-DCB5630A3CE5}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\GrassLayer\footsteps_layer_forest (9)		297032
+	935824904	ModuleDenied	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\D3\{D3722DD8-5198-9536-19D0-127C9E8C7DE4}.wem		\Actor-Mixer Hierarchy\Default Work Unit\UI\UI\ModuleDenied		88296
+	937596688	footsteps_layer_metal (9)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\9B\{9B34B9C1-8F9F-EF7D-75D9-D562B97718DB}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\MetalLayer\footsteps_layer_metal (9)		86768
+	945164036	ModulePlace	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\86\{861CF65D-0232-152C-63DF-16E64B4E0016}.wem		\Actor-Mixer Hierarchy\Default Work Unit\UI\UI\ModulePlace\ModulePlace		352896
+	946409834	KCB Strings Loop 158 bpm 32 bars	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\DA\{DAB90EFC-2664-C549-144B-A553AD4BF675}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\KCB Strings Loop 158 bpm 32 bars\KCB Strings Loop 158 bpm 32 bars		10718120
+	947858370	footsteps_layer_metal (10)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\64\{646166F6-C08C-747A-984A-7C331A996FA8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\MetalLayer\footsteps_layer_metal (10)		88344
+	951029464	CNB Part 2 (drums + choir chops)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\0B\{0BD088B3-EDC5-7EFA-59A9-1AD52504D361}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Boss\Playlist_Phase1\CNB Part 2 (drums + choir chops)_01\CNB Part 2 (drums + choir chops)		7786076
+	955777666	footsteps_layer_metal (4)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\0A\{0A2C6C29-E922-B9F7-2783-8854EE153B99}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\MetalLayer\footsteps_layer_metal (4)		91496
+	965485345	footsteps_wood_layer (6)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\92\{92EE34B6-E7B9-E98D-E7F1-DE8528C75D99}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\WoodLayer_Basic\footsteps_wood_layer (6)		116696
+	979933955	CNB Part 1 (Choir)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\56\{563E99BC-5482-1881-EF6A-47F1D7F7E046}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Boss\Playlist_Intro\CNB Part 1 (Choir)\CNB Part 1 (Choir)		7786076
+	983227476	footsteps_layer_forest (10)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\8B\{8BA492D0-819F-A89C-B599-0BF2CB06E619}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\GrassLayer\footsteps_layer_forest (10)		260808
+	985981269	KCB Drums With Bass 158 bpm 16 bars	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\58\{581E833E-8F39-AFA8-8523-911D4E083191}.wem		\Interactive Music Hierarchy\Default Work Unit\Switch_Gameplay\Switch_Battle\Playlist_Battle_BetweenBattles\KCB Drums With Bass 158 bpm 16 bars\KCB Drums With Bass 158 bpm 16 bars		8574524
+	995786582	footstep_laye_stone (10)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\CF\{CF198E93-4FBA-F01B-FD00-64D31E897855}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\StoneLayer\footstep_laye_stone (10)		126932
+	996826857	UI_Confirm_Option1	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\6C\{6CE41E57-E9B2-3A31-5DB8-4B6E5F247937}.wem		\Actor-Mixer Hierarchy\Default Work Unit\UI\UI\UI_Confirm_Option1		352896
+	996997786	SMG_R_Eject	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\F2\{F2B23B1E-2C95-B88E-A953-4AED58145D3F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ReloadSounds\SMG_R_Eject		441096
+	1011134638	RedBarrerExplosion	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\44\{44C96C3B-D31C-8692-0902-64E597D91DA0}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\RedBarrerExplosion		352896
+	1023623127	Boss AOE Blast	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\BE\{BE6BD5F0-989E-54E7-B683-7EA2B4BA80E1}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemies\Boss\Boss AOE Blast		1209744
+	1027103824	footsteps_layer_forest (8)	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\2F\{2F1CF1E4-5AA0-55E6-BE5B-648EB8C04115}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Footsteps\FootstepSwitchContainer\GrassLayer\footsteps_layer_forest (8)		263168
+	1027256650	HealPlaceholder	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\66\{662034D0-69CC-DF0D-1D46-D54B3339457E}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\Item\HealPlaceholder		352896
+	1035794534	drone_church2	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\0E\{0E94CB17-8C7B-C448-AC08-CFED1F732F59}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Ambience\Ambience\drone_church2		40061072
+	1039022603	SMG_R_Impact	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\BF\{BF5A4FDB-7FC4-3C5D-D5E9-76B3323AD5FF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ReloadSounds\SMG_R_Impact		441096
+	1063743501	ReloadImpact_Pistol	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\38\{38029AD4-5461-BC5C-8491-749C1D70BE10}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\ReloadSounds\ReloadImpact_Pistol		394700
+	1065385213	PlayerMeleeKickHeavySwing	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\D2\{D2017B74-344D-7764-B041-BAB732A638A3}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\GunStuff\KickBlend\PlayerMeleeKickHeavySwing		159404
+	1068290505	CriticalHitTry5000	C:\Users\hjort\Perforce\max.hjort_laptop_GP3\Wwise_Project_GP3Team5_FPSRoguelite\.cache\B2\{B2ADEA9F-4BEB-333D-B0DF-37E921379530}.wem		\Actor-Mixer Hierarchy\Default Work Unit\PlayerSFX\SFX\ReaperTransfers\CriticalHitTry5000		303332
+

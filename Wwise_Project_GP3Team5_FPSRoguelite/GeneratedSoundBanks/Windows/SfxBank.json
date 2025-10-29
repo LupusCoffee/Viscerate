@@ -1,0 +1,3983 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "3017475316",
+    "Type": "User",
+    "GUID": "{3BD65F6A-5241-4A48-A76D-2B599204E96B}",
+    "Language": "SFX",
+    "Hash": "{11B4AE04-80F2-1CFC-B0B4-99C713E67D46}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\SfxBank",
+    "ShortName": "SfxBank",
+    "Path": "SfxBank.bnk",
+    "Media": [
+     {
+      "Id": "7430961",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SPLC-0486_FX_Oneshot_Factory_Drones_Low.wav",
+      "CachePath": "A1/{A1895018-CCCB-F2ED-B0F4-1779DFB0CE0F}.wem"
+     },
+     {
+      "Id": "8537503",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "EnemyGunshot2-001.wav",
+      "CachePath": "89/{89295333-E369-D5F2-54F8-7B74C84730EF}.wem"
+     },
+     {
+      "Id": "25749443",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_metal (2).wav",
+      "CachePath": "77/{7799B317-A0F5-2B5E-B7B9-40FCBF0D1DAC}.wem"
+     },
+     {
+      "Id": "30299201",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ConsumeUpgrade2.wav",
+      "CachePath": "01/{01B0B21A-4F62-5CCE-27C8-3A1B6C0DC140}.wem"
+     },
+     {
+      "Id": "31099180",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ElementalErosion.wav",
+      "CachePath": "6C/{6C4E5F5D-50EB-8F6D-2C03-2886E173BAC0}.wem"
+     },
+     {
+      "Id": "36965915",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KickImpact2.wav",
+      "CachePath": "73/{73F559FA-8558-AFB5-AD10-8EEF82CBB445}.wem"
+     },
+     {
+      "Id": "40760946",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bass3.wav",
+      "CachePath": "88/{8886E3FD-CA70-E945-3356-6AE4D08633E7}.wem"
+     },
+     {
+      "Id": "48206697",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_woodbridge (5).wav",
+      "CachePath": "34/{34A5004B-FAD5-5302-B4A6-06A55418D5A4}.wem"
+     },
+     {
+      "Id": "59641134",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ShotgunBlastSFX.wav",
+      "CachePath": "A6/{A6A76103-B5DD-FF82-F91E-1B85599A4125}.wem"
+     },
+     {
+      "Id": "72494209",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa6.wav",
+      "CachePath": "A1/{A1B682CA-EEE4-E195-75C8-11D3DDE43857}.wem"
+     },
+     {
+      "Id": "80469715",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DashWindLoop.wav",
+      "CachePath": "BF/{BF0806A7-291F-E7F3-1760-833802C2F3AA}.wem"
+     },
+     {
+      "Id": "81924325",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa.wav",
+      "CachePath": "81/{81740A9E-33E0-80FB-9CAE-D0C1920B63C1}.wem"
+     },
+     {
+      "Id": "85807202",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_forest (4).wav",
+      "CachePath": "07/{07CECD32-B4BE-F67F-1A3C-8DE55555D32F}.wem"
+     },
+     {
+      "Id": "87232919",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footstep_laye_stone (1).wav",
+      "CachePath": "66/{661714EB-2025-CFC6-0689-BA3F80BC309D}.wem"
+     },
+     {
+      "Id": "90290828",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KickSuperImpact.wav",
+      "CachePath": "C0/{C0AAC2F2-A348-40B0-B6E6-73A9418BB746}.wem"
+     },
+     {
+      "Id": "91480987",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BulletImpactMetal_BW.54462.wav",
+      "CachePath": "B6/{B6660463-0825-D275-1B61-E72EE3551F6A}.wem"
+     },
+     {
+      "Id": "94393119",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_forest (6).wav",
+      "CachePath": "D7/{D7560F29-9766-647F-79F7-5106ED6DFAAF}.wem"
+     },
+     {
+      "Id": "97716190",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "intro.wav",
+      "CachePath": "FA/{FA546997-DB81-3B18-420E-078714FD5AD1}.wem"
+     },
+     {
+      "Id": "114497378",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ShotgunReload_Windup.wav",
+      "CachePath": "F9/{F95A79AC-A63A-0406-D4D3-53A11D4A2C1C}.wem"
+     },
+     {
+      "Id": "116304604",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "EnemyOnFireLoop.wav",
+      "CachePath": "44/{4485FB5F-7B12-08E2-D82B-BFC1A2CFAD9A}.wem"
+     },
+     {
+      "Id": "120437679",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BulletImpactDirt_BW.54414.wav",
+      "CachePath": "B9/{B94EF7D6-3369-7D1E-61D2-664661EC7D3B}.wem"
+     },
+     {
+      "Id": "127518711",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_wood_layer (5).wav",
+      "CachePath": "45/{45732621-4304-442B-E97A-A98C59AFBB13}.wem"
+     },
+     {
+      "Id": "128385222",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GunShotZeroAlt.wav",
+      "CachePath": "30/{30A94747-C31F-F9C2-2F3D-19C78C0E4B8E}.wem"
+     },
+     {
+      "Id": "129383354",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footstep_laye_stone (5).wav",
+      "CachePath": "55/{556F19D8-C567-06F1-7222-7B0FEFD5FC08}.wem"
+     },
+     {
+      "Id": "133095934",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "dnb jungle try 900.wav",
+      "CachePath": "F1/{F1201E4A-D013-D42B-377B-CD599B051616}.wem"
+     },
+     {
+      "Id": "134334499",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Part 1 (Intro).wav",
+      "CachePath": "CB/{CBCC55BB-D014-3DD0-5B04-14E41B1AB238}.wem"
+     },
+     {
+      "Id": "146364276",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footstep_laye_stone (7).wav",
+      "CachePath": "F9/{F9B44E57-2929-C4CB-ADCE-28CF40C88428}.wem"
+     },
+     {
+      "Id": "154525871",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boss GroundSlam.wav",
+      "CachePath": "51/{517DC80E-5FEA-76E5-1EF4-F00A883BD1A7}.wem"
+     },
+     {
+      "Id": "160502478",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_metal (5).wav",
+      "CachePath": "FE/{FE8CBE3F-0B33-CB7B-D550-28C9F7A4F087}.wem"
+     },
+     {
+      "Id": "165023208",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "UI_Cancel_Option2.wav",
+      "CachePath": "43/{4313B160-82A6-308E-0461-FE3074EBE4F8}.wem"
+     },
+     {
+      "Id": "169015852",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_metal (7).wav",
+      "CachePath": "6C/{6C04BD3F-6D4F-2992-A316-9A0E09222673}.wem"
+     },
+     {
+      "Id": "170067128",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa8-2.wav",
+      "CachePath": "30/{3056C2B5-E27B-3043-8EAA-7C100CB04427}.wem"
+     },
+     {
+      "Id": "170555440",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Amen Break.wav",
+      "CachePath": "2C/{2C7E8635-5B54-7AD9-2831-3111C153BC51}.wem"
+     },
+     {
+      "Id": "170769348",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PlayerJump.wav",
+      "CachePath": "33/{33135711-1ED8-6ED9-2CBD-C7ABF9FA0759}.wem"
+     },
+     {
+      "Id": "178284808",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footstep_laye_stone (9).wav",
+      "CachePath": "0D/{0D24778A-06AF-6584-0364-0BB5D4C8A70F}.wem"
+     },
+     {
+      "Id": "201690493",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GunShotZero.wav",
+      "CachePath": "EF/{EF5B9C30-7D1D-995F-D22E-A4E311EF1602}.wem"
+     },
+     {
+      "Id": "204351671",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MonsterStep3.wav",
+      "CachePath": "37/{376A30EC-9340-7C73-F4DA-CB1E55721159}.wem"
+     },
+     {
+      "Id": "216330076",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CNB Part 2__ChoppedChoir.wav",
+      "CachePath": "ED/{ED18513C-6ADB-C8E5-D149-075BC0E8DFF7}.wem"
+     },
+     {
+      "Id": "216979150",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ShotgunAlt28.wav",
+      "CachePath": "CD/{CD63B019-7F01-2D6E-EFE4-25241F84A86E}.wem"
+     },
+     {
+      "Id": "228723974",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ReloadImpact_Shotgun.wav",
+      "CachePath": "0B/{0B443415-93F7-9674-1961-3B07F5CAD2C0}.wem"
+     },
+     {
+      "Id": "230074519",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_woodbridge (2).wav",
+      "CachePath": "73/{7331734A-36A9-9B29-94DC-5DA3973CCC17}.wem"
+     },
+     {
+      "Id": "231091633",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa6-2.wav",
+      "CachePath": "47/{47E3C4A3-E33A-5F52-C806-C84AC8C7571F}.wem"
+     },
+     {
+      "Id": "238772406",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GoblinScream-001.wav",
+      "CachePath": "26/{2668ABCE-06E2-0589-6172-48D881203536}.wem"
+     },
+     {
+      "Id": "240975423",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "extra bass.wav",
+      "CachePath": "34/{34CAD43F-6A37-A681-59AE-E65991BF7480}.wem"
+     },
+     {
+      "Id": "242114059",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BulletImpactFlesh_BW.54431.wav",
+      "CachePath": "DB/{DB5FF4DB-F990-DA99-A431-E550FC91599D}.wem"
+     },
+     {
+      "Id": "252924683",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_wood_layer (4).wav",
+      "CachePath": "84/{8426197D-DF5D-4EFF-2B46-BEB1B5C015FE}.wem"
+     },
+     {
+      "Id": "274194766",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boss Jump.wav",
+      "CachePath": "40/{40C4997C-24A3-4709-10E0-CDF45E7CE3D6}.wem"
+     },
+     {
+      "Id": "292791617",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_wood_layer (10).wav",
+      "CachePath": "BE/{BE0C528A-67A0-EFA0-09D2-402B8C793913}.wem"
+     },
+     {
+      "Id": "302502206",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_forest (5).wav",
+      "CachePath": "08/{08E787BC-AAFD-8979-1B83-7DD6CC583595}.wem"
+     },
+     {
+      "Id": "307300649",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "EnterRoom.wav",
+      "CachePath": "EF/{EF19E0F6-1FB0-C11D-F577-F5EEC450334B}.wem"
+     },
+     {
+      "Id": "308135640",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Blood Harvest Main Concep.wav",
+      "CachePath": "F3/{F3E5891D-5CD0-77A9-C192-5B45ED96DEA9}.wem"
+     },
+     {
+      "Id": "355422601",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_woodbridge (7).wav",
+      "CachePath": "10/{107DD0A9-0FA2-F046-5365-1E4C01EA9304}.wem"
+     },
+     {
+      "Id": "357778280",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "wav\\HitMarkerSFX.wav",
+      "CachePath": "55/{55C645A6-F1D6-B45D-2701-44B6793E3D15}.wem"
+     },
+     {
+      "Id": "359846762",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CNB Part 2__Kick.wav",
+      "CachePath": "85/{85448A84-3FA1-555D-5A3F-AB6BF18117C7}.wem"
+     },
+     {
+      "Id": "369180388",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footstep_laye_stone (8).wav",
+      "CachePath": "50/{509740AC-05C6-C074-4A73-99B418A1CC14}.wem"
+     },
+     {
+      "Id": "374687495",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boss AOE Charge.wav",
+      "CachePath": "8D/{8D5B4949-9C28-DAF9-88FA-64C4D48CAA41}.wem"
+     },
+     {
+      "Id": "375824617",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "womb2.wav",
+      "CachePath": "6B/{6B267B6D-B3D5-0BD9-B56B-2144642E6310}.wem"
+     },
+     {
+      "Id": "379004362",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "JumpPad.wav",
+      "CachePath": "7B/{7BC7EDCE-6DE4-1020-2D51-D766BCC57D6C}.wem"
+     },
+     {
+      "Id": "381211509",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_metal (8).wav",
+      "CachePath": "F7/{F7267F2B-6762-42DF-3C10-81242485597C}.wem"
+     },
+     {
+      "Id": "382485419",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MonsterStep2.wav",
+      "CachePath": "65/{65A8E321-89F4-267D-E4A7-9268D96ABFF3}.wem"
+     },
+     {
+      "Id": "387589181",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SMGAlt3.wav",
+      "CachePath": "EF/{EF78BA3A-258E-4897-2AEA-745C663DF7C3}.wem"
+     },
+     {
+      "Id": "387658523",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa7.wav",
+      "CachePath": "17/{1750A09F-318E-673E-C3E9-9A1937879C48}.wem"
+     },
+     {
+      "Id": "388675523",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GoblinScream-004.wav",
+      "CachePath": "D8/{D8189A85-0A5A-8634-B1D9-50A0C195B4CE}.wem"
+     },
+     {
+      "Id": "390435074",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PlayerLand.wav",
+      "CachePath": "BF/{BFF08BA3-49D9-7046-D08D-A489FFC37C1D}.wem"
+     },
+     {
+      "Id": "397394937",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SMG Gunshot Draft2.wav",
+      "CachePath": "31/{31EFFF1E-A8F4-6F0A-01F9-72E430FA2079}.wem"
+     },
+     {
+      "Id": "412934620",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_forest (3).wav",
+      "CachePath": "34/{34D738C6-3451-86A9-EEB8-29D772CB79A5}.wem"
+     },
+     {
+      "Id": "417816780",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boss Heart Pump.wav",
+      "CachePath": "BF/{BFA44E0B-3961-7E39-A595-EFDC49D0CB03}.wem"
+     },
+     {
+      "Id": "428813141",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footstep_laye_stone (4).wav",
+      "CachePath": "2A/{2A940DFC-3FAA-039E-C189-2D8BECAEA3BD}.wem"
+     },
+     {
+      "Id": "449811972",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_forest (7).wav",
+      "CachePath": "57/{5709670F-64E8-10C9-7608-8EA14ED6D485}.wem"
+     },
+     {
+      "Id": "453643491",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PunchTelegraph.wav",
+      "CachePath": "B6/{B603BDF8-5E06-5566-9861-38C8E8DFF398}.wem"
+     },
+     {
+      "Id": "460336738",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Drums no bass 158 bpm 16 bars.wav",
+      "CachePath": "AA/{AAAC2A8C-F199-8B84-FE33-EAD3499B668B}.wem"
+     },
+     {
+      "Id": "465596775",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GoblinScream-003.wav",
+      "CachePath": "6C/{6CF8B891-701F-C44D-303F-372A675A5DE8}.wem"
+     },
+     {
+      "Id": "472843539",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_wood_layer (9).wav",
+      "CachePath": "56/{56237D1B-CABD-251E-AF43-C1A58AA97206}.wem"
+     },
+     {
+      "Id": "476595398",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ModuleRip.wav",
+      "CachePath": "06/{0692859C-5151-61A3-FB6D-19E9158E4E32}.wem"
+     },
+     {
+      "Id": "478274575",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_woodbridge (8).wav",
+      "CachePath": "46/{46C9D6B4-DE45-095A-9BAF-FF7704F2B551}.wem"
+     },
+     {
+      "Id": "490648583",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa2.wav",
+      "CachePath": "39/{39323688-7C9E-A77C-A8F2-9AC88424A7BB}.wem"
+     },
+     {
+      "Id": "490752953",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "AE Part 1.wav",
+      "CachePath": "89/{89362160-8088-9C08-00AD-3D79E0165B97}.wem"
+     },
+     {
+      "Id": "491409675",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BulletImpactMetal_BW.54466.wav",
+      "CachePath": "BC/{BCD62641-ABBC-D696-CAC1-82A203CD4224}.wem"
+     },
+     {
+      "Id": "492201904",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DeathMarkersFX.wav",
+      "CachePath": "79/{7938C39B-D8E0-B7C8-9556-D4570F9ED23D}.wem"
+     },
+     {
+      "Id": "494807046",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_wood_layer (1).wav",
+      "CachePath": "95/{95FF703A-072F-43D4-B0CD-8DBA05B7D83B}.wem"
+     },
+     {
+      "Id": "495276530",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "extra bass 2.wav",
+      "CachePath": "79/{79508343-8533-8401-A0C0-A9AD49E8E705}.wem"
+     },
+     {
+      "Id": "501375348",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_forest (1).wav",
+      "CachePath": "BC/{BCCC6F23-80C3-DE02-228B-AC8BBA9523FC}.wem"
+     },
+     {
+      "Id": "503126295",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa7-2.wav",
+      "CachePath": "9D/{9D73F438-2B29-7D6B-9BC8-8349CAA66C51}.wem"
+     },
+     {
+      "Id": "513542968",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa3.wav",
+      "CachePath": "0D/{0D0C1FAF-AA29-1BFA-4774-117E5B383662}.wem"
+     },
+     {
+      "Id": "514831486",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ModuleRipLight.wav",
+      "CachePath": "88/{88918C41-C141-D6D4-4BE4-E90FA59E2D35}.wem"
+     },
+     {
+      "Id": "521494092",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Lunge_Stomach.wav",
+      "CachePath": "59/{5924898E-A146-D268-B0FB-A65B8ECD71E9}.wem"
+     },
+     {
+      "Id": "527851384",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_wood_layer (2).wav",
+      "CachePath": "46/{4612E499-5DB8-E550-23D6-EB63F8B32130}.wem"
+     },
+     {
+      "Id": "532218554",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BulletImpactDirt_BW.54411.wav",
+      "CachePath": "63/{63E4B7CF-DAC8-CDFB-557A-B25E7000EB68}.wem"
+     },
+     {
+      "Id": "536003571",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Part 3.wav",
+      "CachePath": "16/{162640D0-5DFA-8B15-BF8B-28A3F2930423}.wem"
+     },
+     {
+      "Id": "555941076",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "UI_Hover_Option2.wav",
+      "CachePath": "09/{09BA6D28-22E8-B8B8-A5CB-BF82D403908F}.wem"
+     },
+     {
+      "Id": "556149764",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Gore1-002.wav",
+      "CachePath": "F6/{F68AB118-6033-BB5B-DE52-9BA861CAB8D0}.wem"
+     },
+     {
+      "Id": "562146865",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Part 2 (Intro w piano).wav",
+      "CachePath": "FB/{FBB91C9D-F5AD-E85C-AF4C-88DA22073542}.wem"
+     },
+     {
+      "Id": "575379622",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ElementalFire.wav",
+      "CachePath": "FE/{FEEFCF2D-18C9-46B1-2129-EADC6ED0D1DD}.wem"
+     },
+     {
+      "Id": "580936043",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa4.wav",
+      "CachePath": "AC/{ACB0F194-5708-E4C5-6A0E-B4DB797BFF49}.wem"
+     },
+     {
+      "Id": "581888068",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ExitRoom.wav",
+      "CachePath": "50/{503B7BEB-7AAC-6B43-8E6D-03F172DB3525}.wem"
+     },
+     {
+      "Id": "588222744",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GunShotOneAlt.wav",
+      "CachePath": "88/{8811676D-B2D6-781D-C9A5-6983AFFED1EF}.wem"
+     },
+     {
+      "Id": "588854449",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FireballImpact.wav",
+      "CachePath": "9E/{9E0164BF-E645-2587-3C11-9BC2525598AC}.wem"
+     },
+     {
+      "Id": "592112525",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_woodbridge (1).wav",
+      "CachePath": "59/{595A3D00-5FB6-AF6D-C668-E074C4C64FE0}.wem"
+     },
+     {
+      "Id": "593268442",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_forest (2).wav",
+      "CachePath": "C5/{C531B89D-CC6A-18E4-F427-76156398B66E}.wem"
+     },
+     {
+      "Id": "602007151",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Gore1.wav",
+      "CachePath": "73/{73A160BD-BEEF-8D81-111F-8185BECA2B1A}.wem"
+     },
+     {
+      "Id": "602036060",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ReloadCylinderDrop_Shotgun.wav",
+      "CachePath": "2C/{2C079A82-4A5D-A498-C50B-C7F1A87794D2}.wem"
+     },
+     {
+      "Id": "603560415",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ESM_DGF_fx_foley_footstep_concrete_warrior_walk_heavy_armor_slow_05.wav",
+      "CachePath": "07/{07BDB66E-BED4-73D2-B5BD-8328F93DBC68}.wem"
+     },
+     {
+      "Id": "607098020",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_wood_layer (3).wav",
+      "CachePath": "BB/{BB001FD9-A858-3179-82E0-06A10726603B}.wem"
+     },
+     {
+      "Id": "612578378",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ElementalIce.wav",
+      "CachePath": "CE/{CE29F294-931C-26EA-1328-68D3E0F78A93}.wem"
+     },
+     {
+      "Id": "616373412",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_wood_layer (7).wav",
+      "CachePath": "56/{563B1F56-9D96-6B4F-62FB-F23CAA430451}.wem"
+     },
+     {
+      "Id": "647130858",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ReloadWindup.wav",
+      "CachePath": "76/{76ED7431-3728-F5A0-2BE7-3AAAAAE5A0D7}.wem"
+     },
+     {
+      "Id": "657313687",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_metal (3).wav",
+      "CachePath": "D3/{D33C0084-B2AE-5BCC-1350-3EB61343C01F}.wem"
+     },
+     {
+      "Id": "657316700",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BulletImpactDirt_BW.54407.wav",
+      "CachePath": "D6/{D68B622B-FEAE-3EAF-4CC2-DF2F6ABC1EC8}.wem"
+     },
+     {
+      "Id": "661203655",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "transition effect.wav",
+      "CachePath": "BE/{BE1DDE5D-5062-A68E-F7C0-AE5509BB2E75}.wem"
+     },
+     {
+      "Id": "678680130",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footstep_laye_stone (2).wav",
+      "CachePath": "FC/{FCDF7050-CD17-B3B2-C7E3-B9F53B45B4B8}.wem"
+     },
+     {
+      "Id": "683318833",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_wood_layer (8).wav",
+      "CachePath": "C9/{C944EBF8-31FD-59D7-0F3A-539C570C6AE9}.wem"
+     },
+     {
+      "Id": "685018483",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BulletImpactFlesh_BW.54440.wav",
+      "CachePath": "F5/{F50565CC-5A26-7F20-C0D0-7077B7AB8A11}.wem"
+     },
+     {
+      "Id": "685057588",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_woodbridge (10).wav",
+      "CachePath": "04/{04F16DEB-B616-4055-1C01-D3F86683F39F}.wem"
+     },
+     {
+      "Id": "689742926",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boss EarthShatter.wav",
+      "CachePath": "1A/{1AAFA59C-D915-6F93-571F-8B19119BBD26}.wem"
+     },
+     {
+      "Id": "697605563",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_metal (1).wav",
+      "CachePath": "56/{56646594-F0D0-C916-D891-D463D5C1D9B2}.wem"
+     },
+     {
+      "Id": "712378804",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_woodbridge (6).wav",
+      "CachePath": "82/{822BFBE8-8ACE-4D61-E441-500D112F09D8}.wem"
+     },
+     {
+      "Id": "724369214",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BulletImpactHead_BW.54457.wav",
+      "CachePath": "18/{187F144A-BD78-B0B6-DE7D-0773FF4C2E3D}.wem"
+     },
+     {
+      "Id": "731339679",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boss Charge Laser.wav",
+      "CachePath": "D6/{D66A0492-A543-C125-77B7-3B39B6AE22D2}.wem"
+     },
+     {
+      "Id": "731822881",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MonsterStep1.wav",
+      "CachePath": "5E/{5E3533C0-86F4-1CC2-12D0-E8A22E083447}.wem"
+     },
+     {
+      "Id": "737755253",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Gore1-003.wav",
+      "CachePath": "7E/{7EB91625-8605-EEAA-BDFB-AA8A86C02D87}.wem"
+     },
+     {
+      "Id": "738574749",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_metal (6).wav",
+      "CachePath": "6E/{6E5C9F88-8F43-934F-9868-359A43DD2AA0}.wem"
+     },
+     {
+      "Id": "739307082",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Part 5 (Drums low intensity).wav",
+      "CachePath": "1D/{1D78C1EE-6D60-9EDE-6CA7-E22F52E95B67}.wem"
+     },
+     {
+      "Id": "754046622",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Lunge_Claws.wav",
+      "CachePath": "AE/{AEC80FFD-DF50-4C57-88C1-25EB207621C5}.wem"
+     },
+     {
+      "Id": "759110968",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Gore1-001.wav",
+      "CachePath": "29/{29041839-9338-AD2A-DB9C-4A8C4C93A578}.wem"
+     },
+     {
+      "Id": "772219031",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GoblinScream.wav",
+      "CachePath": "87/{87894828-824A-BF34-F8C3-53DC4117B48F}.wem"
+     },
+     {
+      "Id": "775244281",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DashSoundTry1.wav",
+      "CachePath": "30/{309EFA51-8890-1FB6-1886-80A949BE62D3}.wem"
+     },
+     {
+      "Id": "792367426",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CNB Part 2__808 [lost].wav",
+      "CachePath": "38/{38B16C50-ECD8-D3E2-4251-8C450BFB4864}.wem"
+     },
+     {
+      "Id": "798484418",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa5.wav",
+      "CachePath": "AA/{AA5F0408-7827-0BDB-334C-08C245736D37}.wem"
+     },
+     {
+      "Id": "814358546",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SMG_R_Windup.wav",
+      "CachePath": "72/{72382090-0D2F-614D-39ED-2670F384EEE1}.wem"
+     },
+     {
+      "Id": "814391965",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_woodbridge (4).wav",
+      "CachePath": "74/{74CCE068-B992-F915-E3C9-5D0795CE65B4}.wem"
+     },
+     {
+      "Id": "825699660",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "AbandonedChurch_BW.11598.wav",
+      "CachePath": "1E/{1E700DD0-FF7A-F9F0-6BBF-D53B8C444CCA}.wem"
+     },
+     {
+      "Id": "826220444",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footstep_laye_stone (3).wav",
+      "CachePath": "66/{6635A8C6-A1DC-0303-F085-E6441AF1BDFD}.wem"
+     },
+     {
+      "Id": "835816819",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ReloadCylinderDrop.wav",
+      "CachePath": "6D/{6D0AF890-C824-63A5-76AB-AF200FAFD283}.wem"
+     },
+     {
+      "Id": "851686882",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BulletImpactMetal_BW.54458.wav",
+      "CachePath": "23/{23684E3B-E8AE-4E97-91F3-DAC2D212B159}.wem"
+     },
+     {
+      "Id": "851754865",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Part 4.wav",
+      "CachePath": "6A/{6ACF0B98-105C-2E64-FD96-83085AC998A1}.wem"
+     },
+     {
+      "Id": "854272354",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footstep_laye_stone (6).wav",
+      "CachePath": "98/{9843E69D-9F3D-D993-6008-7F3D0C5952A3}.wem"
+     },
+     {
+      "Id": "861994767",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Part 7 (Drums higher intensity).wav",
+      "CachePath": "59/{59327CF0-93AA-02D4-EC8A-9068ADA3347A}.wem"
+     },
+     {
+      "Id": "862523505",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GunReload_Windup+Impact+Hand+Drop.wav",
+      "CachePath": "D8/{D845008D-CCD8-37A0-84EC-334726D67541}.wem"
+     },
+     {
+      "Id": "863934950",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Part 6 (Drums mid intensity).wav",
+      "CachePath": "AB/{ABF12949-37E7-5EA4-BB0A-95E870E35D28}.wem"
+     },
+     {
+      "Id": "867709917",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GoblinScream-002.wav",
+      "CachePath": "7F/{7F549F7B-DC86-349B-1D2E-37FC05E0628E}.wem"
+     },
+     {
+      "Id": "871021425",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "JuicierKick.wav",
+      "CachePath": "33/{33321F79-6E74-6345-B778-65D375F4BBD4}.wem"
+     },
+     {
+      "Id": "878478452",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boss Laser.wav",
+      "CachePath": "3A/{3AC971BD-CE24-DF66-EF02-A227520FC547}.wem"
+     },
+     {
+      "Id": "879082318",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Eery Chords Loop (87.5 bpm, 16 bars).wav",
+      "CachePath": "9A/{9AEB46CD-C0E7-357C-8EA0-382B6D3D4468}.wem"
+     },
+     {
+      "Id": "888266715",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Windup.wav",
+      "CachePath": "30/{30A60445-C2D5-5B62-7736-D3DAEC5FEFA9}.wem"
+     },
+     {
+      "Id": "889340213",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "wav\\EnemySpawnPortal.wav",
+      "CachePath": "4C/{4CE43695-D308-164B-C501-C92FEE682A40}.wem"
+     },
+     {
+      "Id": "891147047",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ElementalShock.wav",
+      "CachePath": "F1/{F12BDCC2-5B83-B7B9-D4CB-3083CC3E7D95}.wem"
+     },
+     {
+      "Id": "900242760",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "StunEnemyPoise2.wav",
+      "CachePath": "26/{26AE68CE-A84F-B630-F36C-0A46E8633BA4}.wem"
+     },
+     {
+      "Id": "900591038",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_woodbridge (9).wav",
+      "CachePath": "0B/{0BC905C6-5BCB-36CD-A97D-999C8589060A}.wem"
+     },
+     {
+      "Id": "901201311",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PunchImpact.wav",
+      "CachePath": "63/{638DADB5-66AA-D31F-CF6F-6BE536A7EB10}.wem"
+     },
+     {
+      "Id": "905339994",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CNB Part 2__Drums.wav",
+      "CachePath": "F2/{F2CB6221-C157-0EFF-C958-87A37657D337}.wem"
+     },
+     {
+      "Id": "915870335",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "bassaaaaaaaaa8.wav",
+      "CachePath": "F1/{F121C225-71CA-4973-607A-3469993982D4}.wem"
+     },
+     {
+      "Id": "928906943",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CoinCollect.wav",
+      "CachePath": "76/{767B0546-FE7F-7A00-4196-6227B924F251}.wem"
+     },
+     {
+      "Id": "932907698",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_woodbridge (3).wav",
+      "CachePath": "4F/{4FB537BB-965E-DAD1-AB11-2F75BD808F5B}.wem"
+     },
+     {
+      "Id": "933426074",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_forest (9).wav",
+      "CachePath": "41/{4107A31B-BE70-6AF5-6159-DCB5630A3CE5}.wem"
+     },
+     {
+      "Id": "935824904",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "FleshDenied.wav",
+      "CachePath": "D3/{D3722DD8-5198-9536-19D0-127C9E8C7DE4}.wem"
+     },
+     {
+      "Id": "937596688",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_metal (9).wav",
+      "CachePath": "9B/{9B34B9C1-8F9F-EF7D-75D9-D562B97718DB}.wem"
+     },
+     {
+      "Id": "945164036",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ModulePlace.wav",
+      "CachePath": "86/{861CF65D-0232-152C-63DF-16E64B4E0016}.wem"
+     },
+     {
+      "Id": "946409834",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Strings Loop 158 bpm 32 bars.wav",
+      "CachePath": "DA/{DAB90EFC-2664-C549-144B-A553AD4BF675}.wem"
+     },
+     {
+      "Id": "947858370",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_metal (10).wav",
+      "CachePath": "64/{646166F6-C08C-747A-984A-7C331A996FA8}.wem"
+     },
+     {
+      "Id": "951029464",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CNB Part 2 (drums + choir chops).wav",
+      "CachePath": "0B/{0BD088B3-EDC5-7EFA-59A9-1AD52504D361}.wem"
+     },
+     {
+      "Id": "955777666",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_metal (4).wav",
+      "CachePath": "0A/{0A2C6C29-E922-B9F7-2783-8854EE153B99}.wem"
+     },
+     {
+      "Id": "965485345",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_wood_layer (6).wav",
+      "CachePath": "92/{92EE34B6-E7B9-E98D-E7F1-DE8528C75D99}.wem"
+     },
+     {
+      "Id": "979933955",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CNB Part 1 (Choir).wav",
+      "CachePath": "56/{563E99BC-5482-1881-EF6A-47F1D7F7E046}.wem"
+     },
+     {
+      "Id": "983227476",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_forest (10).wav",
+      "CachePath": "8B/{8BA492D0-819F-A89C-B599-0BF2CB06E619}.wem"
+     },
+     {
+      "Id": "985981269",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "KCB Drums With Bass 158 bpm 16 bars.wav",
+      "CachePath": "58/{581E833E-8F39-AFA8-8523-911D4E083191}.wem"
+     },
+     {
+      "Id": "995786582",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footstep_laye_stone (10).wav",
+      "CachePath": "CF/{CF198E93-4FBA-F01B-FD00-64D31E897855}.wem"
+     },
+     {
+      "Id": "996826857",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "UI_Confirm_Option2.wav",
+      "CachePath": "6C/{6CE41E57-E9B2-3A31-5DB8-4B6E5F247937}.wem"
+     },
+     {
+      "Id": "996997786",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SMG_R_Eject.wav",
+      "CachePath": "F2/{F2B23B1E-2C95-B88E-A953-4AED58145D3F}.wem"
+     },
+     {
+      "Id": "1011134638",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "RedBarrerExplosion.wav",
+      "CachePath": "44/{44C96C3B-D31C-8692-0902-64E597D91DA0}.wem"
+     },
+     {
+      "Id": "1023623127",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boss AOE Blast.wav",
+      "CachePath": "BE/{BE6BD5F0-989E-54E7-B683-7EA2B4BA80E1}.wem"
+     },
+     {
+      "Id": "1027103824",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "footsteps_layer_forest (8).wav",
+      "CachePath": "2F/{2F1CF1E4-5AA0-55E6-BE5B-648EB8C04115}.wem"
+     },
+     {
+      "Id": "1027256650",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "HealPlaceholder.wav",
+      "CachePath": "66/{662034D0-69CC-DF0D-1D46-D54B3339457E}.wem"
+     },
+     {
+      "Id": "1035794534",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "AbandonedChurch_BW.11596.wav",
+      "CachePath": "0E/{0E94CB17-8C7B-C448-AC08-CFED1F732F59}.wem"
+     },
+     {
+      "Id": "1039022603",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SMG_R_Impact.wav",
+      "CachePath": "BF/{BF5A4FDB-7FC4-3C5D-D5E9-76B3323AD5FF}.wem"
+     },
+     {
+      "Id": "1063743501",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ReloadImpact.wav",
+      "CachePath": "38/{38029AD4-5461-BC5C-8491-749C1D70BE10}.wem"
+     },
+     {
+      "Id": "1065385213",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PlayerMeleeKickHeavySwing.wav",
+      "CachePath": "D2/{D2017B74-344D-7764-B041-BAB732A638A3}.wem"
+     },
+     {
+      "Id": "1068290505",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CriticalHitTry5000.wav",
+      "CachePath": "B2/{B2ADEA9F-4BEB-333D-B0DF-37E921379530}.wem"
+     }
+    ],
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "117157013",
+       "Name": "Time Stretch (Custom)",
+       "ObjectPath": "\\Actor-Mixer Hierarchy\\Default Work Unit\\PlayerSFX\\SFX\\GunStuff\\GunReload_Full\\[Effect Slot [0]: (Time Stretch)]\\Time Stretch (Custom)",
+       "GUID": "{889ECCBC-5327-4E7C-8680-5F96F1870DB8}",
+       "LibName": "Wwise Time Stretch",
+       "LibId": "8519683"
+      },
+      {
+       "Id": "676368029",
+       "Name": "Compressor (Custom)",
+       "ObjectPath": "\\Actor-Mixer Hierarchy\\Default Work Unit\\PlayerSFX\\SFX\\GunStuff\\KickSuperImpact\\[Effect Slot [0]: (Compressor)]\\Compressor (Custom)",
+       "GUID": "{B146849F-1056-45BD-9A19-4787DCAB6F93}",
+       "LibName": "Wwise Compressor",
+       "LibId": "7077891"
+      },
+      {
+       "Id": "777635590",
+       "Name": "Time Stretch (Custom)",
+       "ObjectPath": "\\Actor-Mixer Hierarchy\\Default Work Unit\\PlayerSFX\\SFX\\ReaperTransfers\\HitMarkerSFX\\[Effect Slot [0]: (Time Stretch)]\\Time Stretch (Custom)",
+       "GUID": "{70B18C45-9723-4088-9A40-1CA7C8681D26}",
+       "LibName": "Wwise Time Stretch",
+       "LibId": "8519683"
+      },
+      {
+       "Id": "804210493",
+       "Name": "Parametric EQ (Custom)",
+       "ObjectPath": "\\Actor-Mixer Hierarchy\\Default Work Unit\\Enemies\\Attacks\\EnemyGunshot2-001\\[Effect Slot [0]: (Parametric EQ)]\\Parametric EQ (Custom)",
+       "GUID": "{4BD9AF68-57A4-4F93-979B-5341AFE9ABE9}",
+       "LibName": "Wwise Parametric EQ",
+       "LibId": "6881283"
+      },
+      {
+       "Id": "935848361",
+       "Name": "Compressor (Custom)",
+       "ObjectPath": "\\Actor-Mixer Hierarchy\\Default Work Unit\\Enemies\\Footsteps\\[Effect Slot [1]: (Compressor)]\\Compressor (Custom)",
+       "GUID": "{27E8A8D2-CF36-4959-A312-F680FF39C209}",
+       "LibName": "Wwise Compressor",
+       "LibId": "7077891"
+      },
+      {
+       "Id": "955891452",
+       "Name": "Parametric EQ (Custom)",
+       "ObjectPath": "\\Actor-Mixer Hierarchy\\Default Work Unit\\Enemies\\Footsteps\\[Effect Slot [0]: (Parametric EQ)]\\Parametric EQ (Custom)",
+       "GUID": "{42877AA9-07D6-4969-BA2C-526B9C77D15A}",
+       "LibName": "Wwise Parametric EQ",
+       "LibId": "6881283"
+      }
+     ],
+     "ShareSets": [
+      {
+       "Id": "48620415",
+       "Name": "Have_U_Ever_Been_Outside",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Exteriors\\Have_U_Ever_Been_Outside",
+       "GUID": "{FE29AE8D-FD86-4652-A95D-68D32F5760EC}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "602546716",
+       "Name": "Room_Large",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Rooms\\Room_Large",
+       "GUID": "{AD8EFAFC-7121-4D5F-BE4D-B13FBD6CEBAE}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "1990128658",
+       "Name": "Room_Medium",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Rooms\\Room_Medium",
+       "GUID": "{F5C06EC1-E4A4-4332-A7D3-A89E2986B74F}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "2135883084",
+       "Name": "Nasty_Radio",
+       "ObjectPath": "\\Effects\\Factory Effects\\Peak Limiter\\Nasty_Radio",
+       "GUID": "{7E6FAC41-3332-47EA-9AC6-625A78B63226}",
+       "LibName": "Wwise Peak Limiter",
+       "LibId": "7208963"
+      },
+      {
+       "Id": "2662085913",
+       "Name": "Large_Church1",
+       "ObjectPath": "\\Effects\\Factory Effects\\Matrix Reverb\\Large_Church1",
+       "GUID": "{9B6E8B78-EF8C-494C-AADA-D01CF51B5FAC}",
+       "LibName": "Wwise Matrix Reverb",
+       "LibId": "7536643"
+      },
+      {
+       "Id": "2849147824",
+       "Name": "Medium",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Cathedrals\\Medium",
+       "GUID": "{AEB3F175-958B-45F2-A4C2-3FBD4F456568}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "2995775460",
+       "Name": "Room_Small",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Rooms\\Room_Small",
+       "GUID": "{577F1466-A63B-47F7-98BD-C56E433F8B5D}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "3043085106",
+       "Name": "High_Impact",
+       "ObjectPath": "\\Effects\\Factory Effects\\Compressor\\High_Impact",
+       "GUID": "{2AFD6FB0-C906-4683-A377-FEEEF72967B0}",
+       "LibName": "Wwise Compressor",
+       "LibId": "7077891"
+      }
+     ]
+    },
+    "Events": [
+     {
+      "Id": "1465532298",
+      "Name": "Play_Boss_AOE_Blast",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Boss_AOE_Blast",
+      "GUID": "{576372F6-3E4B-4C88-9F0A-8A0CA6A6BF41}",
+      "MaxAttenuation": "400",
+      "DurationType": "OneShot",
+      "DurationMin": "6.857143",
+      "DurationMax": "6.857143",
+      "MediaRefs": [
+       {
+        "Id": "1023623127"
+       }
+      ]
+     },
+     {
+      "Id": "1698791688",
+      "Name": "Play_Boss_AOE_Charge",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Boss_AOE_Charge",
+      "GUID": "{2A19962B-2405-4886-ACD7-05717E3CEA46}",
+      "MaxAttenuation": "400",
+      "DurationType": "OneShot",
+      "DurationMin": "13.714286",
+      "DurationMax": "13.714286",
+      "MediaRefs": [
+       {
+        "Id": "374687495"
+       }
+      ]
+     },
+     {
+      "Id": "4231966784",
+      "Name": "Play_Boss_Charge_Laser",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Boss_Charge_Laser",
+      "GUID": "{6B7064B5-3C9D-4666-8064-50AD9FAFD399}",
+      "MaxAttenuation": "400",
+      "DurationType": "OneShot",
+      "DurationMin": "6.857143",
+      "DurationMax": "6.857143",
+      "MediaRefs": [
+       {
+        "Id": "731339679"
+       }
+      ]
+     },
+     {
+      "Id": "3077976863",
+      "Name": "Play_Boss_EarthShatter",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Boss_EarthShatter",
+      "GUID": "{21F15CF4-A487-4DA7-9AB9-42CB3CD72EFB}",
+      "MaxAttenuation": "400",
+      "DurationType": "OneShot",
+      "DurationMin": "8.419637",
+      "DurationMax": "8.419637",
+      "MediaRefs": [
+       {
+        "Id": "689742926"
+       }
+      ]
+     },
+     {
+      "Id": "3894336514",
+      "Name": "Play_Boss_GroundSlam",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Boss_GroundSlam",
+      "GUID": "{618BCADC-BF20-418B-BBC8-F9CB605AB8C1}",
+      "MaxAttenuation": "400",
+      "DurationType": "OneShot",
+      "DurationMin": "6.857143",
+      "DurationMax": "6.857143",
+      "MediaRefs": [
+       {
+        "Id": "154525871"
+       }
+      ]
+     },
+     {
+      "Id": "2141083693",
+      "Name": "Play_Boss_Heart_Pump",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Boss_Heart_Pump",
+      "GUID": "{450A0E2E-22C1-4849-8675-756291D50F5B}",
+      "MaxAttenuation": "400",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "417816780"
+       }
+      ]
+     },
+     {
+      "Id": "3271000828",
+      "Name": "Play_Boss_Jump",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Boss_Jump",
+      "GUID": "{F7BE8777-78D5-462E-A499-CAFC4B91AAB1}",
+      "MaxAttenuation": "400",
+      "DurationType": "OneShot",
+      "DurationMin": "3.4285715",
+      "DurationMax": "3.4285715",
+      "MediaRefs": [
+       {
+        "Id": "274194766"
+       }
+      ]
+     },
+     {
+      "Id": "4089227161",
+      "Name": "Play_Boss_Laser",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Boss_Laser",
+      "GUID": "{2DC1CA34-E123-42DB-89B4-587F1D5DECB2}",
+      "MaxAttenuation": "400",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "731339679"
+       },
+       {
+        "Id": "878478452"
+       }
+      ]
+     },
+     {
+      "Id": "940820101",
+      "Name": "Play_Boss_Laser_01",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Boss_Laser_01",
+      "GUID": "{B9F147F3-D4DB-431B-8572-72FFC790E425}",
+      "MaxAttenuation": "400",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "878478452"
+       }
+      ]
+     },
+     {
+      "Id": "140749424",
+      "Name": "Play_BulletImpact",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_BulletImpact",
+      "GUID": "{AA70E018-D95E-4D4D-87AF-2A60574476CF}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.4371343",
+      "DurationMax": "1.7061423",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1011689332",
+         "Id": "2195636714",
+         "GUID": "{1F908F15-E86C-4E39-B420-F489111532E6}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "120437679"
+         },
+         {
+          "Id": "532218554"
+         },
+         {
+          "Id": "657316700"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1011689332",
+         "Id": "1153642577",
+         "GUID": "{4B7E5036-257D-410D-8408-10531D9A0C51}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "242114059"
+         },
+         {
+          "Id": "685018483"
+         },
+         {
+          "Id": "724369214"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1011689332",
+         "Id": "2473969246",
+         "GUID": "{8758504D-8D57-4E77-B251-4733FD85E90B}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "91480987"
+         },
+         {
+          "Id": "491409675"
+         },
+         {
+          "Id": "851686882"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "979988297",
+      "Name": "Play_CoinCollect",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_CoinCollect",
+      "GUID": "{69DBC47F-4992-476A-AF3D-086EC6C01E40}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.247434",
+      "DurationMax": "4.7675843",
+      "MediaRefs": [
+       {
+        "Id": "928906943"
+       }
+      ]
+     },
+     {
+      "Id": "2560971550",
+      "Name": "Play_ConsumeUpgrade2",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ConsumeUpgrade2",
+      "GUID": "{31C8A607-D8E5-4CAC-BD5E-7B788C97809D}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.5",
+      "DurationMax": "4.5",
+      "MediaRefs": [
+       {
+        "Id": "30299201"
+       }
+      ]
+     },
+     {
+      "Id": "3705262296",
+      "Name": "Play_CriticalHitTry5000",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_CriticalHitTry5000",
+      "GUID": "{93901CC7-BC6E-43D5-8CE1-EBF34C4667AB}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.6698233",
+      "DurationMax": "1.7691162",
+      "MediaRefs": [
+       {
+        "Id": "1068290505"
+       }
+      ]
+     },
+     {
+      "Id": "1174961195",
+      "Name": "Play_DeathMarkerSFX",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_DeathMarkerSFX",
+      "GUID": "{E3596C5A-840F-41F1-B2ED-476E82D89B72}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.4971202",
+      "DurationMax": "0.5",
+      "MediaRefs": [
+       {
+        "Id": "492201904"
+       }
+      ]
+     },
+     {
+      "Id": "3824958640",
+      "Name": "Play_dnb_jungle_try_900",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_dnb_jungle_try_900",
+      "GUID": "{7A5D8B62-DCBB-4C16-B0EB-077F17361529}",
+      "MaxAttenuation": "1000",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "133095934"
+       }
+      ]
+     },
+     {
+      "Id": "768367851",
+      "Name": "Play_drone_church1",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_drone_church1",
+      "GUID": "{7E01CDAD-734A-4D7A-B7C4-20F7F0C74153}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "825699660"
+       }
+      ]
+     },
+     {
+      "Id": "768367848",
+      "Name": "Play_drone_church2",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_drone_church2",
+      "GUID": "{69042E92-4761-41EB-BA79-794BB7A68B8F}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "1035794534"
+       }
+      ]
+     },
+     {
+      "Id": "4140804279",
+      "Name": "Play_drone_factory",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_drone_factory",
+      "GUID": "{34B2ADE5-77D0-4EF9-B038-BE645CECDBE8}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "7430961"
+       }
+      ]
+     },
+     {
+      "Id": "1119707372",
+      "Name": "Play_ElementalErosion",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ElementalErosion",
+      "GUID": "{5538CA7D-B3A7-49FD-9F09-578208EBD1C2}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "1.9976907",
+      "DurationMax": "2.0034688",
+      "MediaRefs": [
+       {
+        "Id": "31099180"
+       }
+      ]
+     },
+     {
+      "Id": "2006451445",
+      "Name": "Play_ElementalFire",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ElementalFire",
+      "GUID": "{FAC13495-9024-418E-A6F7-A1B64EF6C505}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "1.8877485",
+      "DurationMax": "2.1189263",
+      "MediaRefs": [
+       {
+        "Id": "575379622"
+       }
+      ]
+     },
+     {
+      "Id": "1745634754",
+      "Name": "Play_ElementalIce",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ElementalIce",
+      "GUID": "{5A7A9C04-5E84-45E8-AC1F-52A84ED8D07C}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "1.8877485",
+      "DurationMax": "2.1189263",
+      "MediaRefs": [
+       {
+        "Id": "612578378"
+       }
+      ]
+     },
+     {
+      "Id": "2908459545",
+      "Name": "Play_ElementalShock",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ElementalShock",
+      "GUID": "{DCC686CD-E438-4B99-8ED0-47A89488E9D2}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.94387424",
+      "DurationMax": "1.0594631",
+      "MediaRefs": [
+       {
+        "Id": "891147047"
+       }
+      ]
+     },
+     {
+      "Id": "6532376",
+      "Name": "Play_EnemyFootstep",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_EnemyFootstep",
+      "GUID": "{F1B7E6FB-5980-4755-8F98-3DFBF4FE7686}",
+      "MaxAttenuation": "3500",
+      "DurationType": "OneShot",
+      "DurationMin": "0.9548416",
+      "DurationMax": "1.0717734",
+      "MediaRefs": [
+       {
+        "Id": "204351671"
+       },
+       {
+        "Id": "382485419"
+       },
+       {
+        "Id": "731822881"
+       }
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "935848361"
+        },
+        {
+         "Id": "955891452"
+        }
+       ],
+       "ShareSets": [
+        {
+         "Id": "2135883084"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "950224681",
+      "Name": "Play_EnemyGunShot1",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_EnemyGunShot1",
+      "GUID": "{13347422-3C5C-40EF-83AA-64013F201F51}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.95760334",
+      "DurationMax": "1.0442737",
+      "MediaRefs": [
+       {
+        "Id": "8537503"
+       }
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "804210493"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "3895691367",
+      "Name": "Play_EnemyOnFireLoop",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_EnemyOnFireLoop",
+      "GUID": "{97F46002-C1DF-4E02-872C-B1447333D2C5}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "16",
+      "DurationMax": "16",
+      "MediaRefs": [
+       {
+        "Id": "116304604"
+       }
+      ]
+     },
+     {
+      "Id": "1047689829",
+      "Name": "Play_EnemySpawnPortal",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_EnemySpawnPortal",
+      "GUID": "{CE260B54-B48D-4470-98D0-829DD651D222}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "1.7817974",
+      "DurationMax": "2.244924",
+      "MediaRefs": [
+       {
+        "Id": "889340213"
+       }
+      ]
+     },
+     {
+      "Id": "410864817",
+      "Name": "Play_EnterRoom",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_EnterRoom",
+      "GUID": "{B8CBC38F-E852-404F-9D78-05ED88BD6963}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5",
+      "DurationMax": "2.5",
+      "MediaRefs": [
+       {
+        "Id": "307300649"
+       }
+      ],
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2662085913"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "844511127",
+      "Name": "Play_ExitRoom",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ExitRoom",
+      "GUID": "{14B221E0-D3A3-41BB-81E4-6C38D8048E69}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.037959",
+      "DurationMax": "2.037959",
+      "MediaRefs": [
+       {
+        "Id": "581888068"
+       }
+      ],
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2662085913"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "612959339",
+      "Name": "Play_FireballImpact",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_FireballImpact",
+      "GUID": "{8DE20016-392C-4071-830B-DC68A09A5E6E}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.0379592",
+      "DurationMax": "1.0379592",
+      "MediaRefs": [
+       {
+        "Id": "588854449"
+       }
+      ]
+     },
+     {
+      "Id": "3087740653",
+      "Name": "Play_FootstepSwitchContainer",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_FootstepSwitchContainer",
+      "GUID": "{5BA8FBDD-3D05-49BE-8291-3E025DCC7DB1}",
+      "MaxAttenuation": "2000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.22884198",
+      "DurationMax": "1.7831174",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "466066820",
+         "Id": "4248645337",
+         "GUID": "{EED5AB1B-C390-4BEA-917E-874534243533}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "85807202"
+         },
+         {
+          "Id": "94393119"
+         },
+         {
+          "Id": "302502206"
+         },
+         {
+          "Id": "412934620"
+         },
+         {
+          "Id": "449811972"
+         },
+         {
+          "Id": "501375348"
+         },
+         {
+          "Id": "593268442"
+         },
+         {
+          "Id": "603560415"
+         },
+         {
+          "Id": "933426074"
+         },
+         {
+          "Id": "983227476"
+         },
+         {
+          "Id": "1027103824"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "466066820",
+         "Id": "2473969246",
+         "GUID": "{9111CB86-077C-4B17-A548-C1FBAC016E86}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "25749443"
+         },
+         {
+          "Id": "160502478"
+         },
+         {
+          "Id": "169015852"
+         },
+         {
+          "Id": "381211509"
+         },
+         {
+          "Id": "603560415"
+         },
+         {
+          "Id": "657313687"
+         },
+         {
+          "Id": "697605563"
+         },
+         {
+          "Id": "738574749"
+         },
+         {
+          "Id": "937596688"
+         },
+         {
+          "Id": "947858370"
+         },
+         {
+          "Id": "955777666"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "466066820",
+         "Id": "1240531277",
+         "GUID": "{101E0691-B42A-4CB2-B18D-5627B29C19AF}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "48206697"
+         },
+         {
+          "Id": "230074519"
+         },
+         {
+          "Id": "355422601"
+         },
+         {
+          "Id": "478274575"
+         },
+         {
+          "Id": "592112525"
+         },
+         {
+          "Id": "603560415"
+         },
+         {
+          "Id": "685057588"
+         },
+         {
+          "Id": "712378804"
+         },
+         {
+          "Id": "814391965"
+         },
+         {
+          "Id": "900591038"
+         },
+         {
+          "Id": "932907698"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "466066820",
+         "Id": "1368087076",
+         "GUID": "{1A525FD0-EAEC-4AB9-BD35-1BBAD39FC43C}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "127518711"
+         },
+         {
+          "Id": "252924683"
+         },
+         {
+          "Id": "292791617"
+         },
+         {
+          "Id": "472843539"
+         },
+         {
+          "Id": "494807046"
+         },
+         {
+          "Id": "527851384"
+         },
+         {
+          "Id": "603560415"
+         },
+         {
+          "Id": "607098020"
+         },
+         {
+          "Id": "616373412"
+         },
+         {
+          "Id": "683318833"
+         },
+         {
+          "Id": "965485345"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "466066820",
+         "Id": "1216965916",
+         "GUID": "{39A5D3F5-3746-4F55-83F5-8F3B655150DC}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "87232919"
+         },
+         {
+          "Id": "129383354"
+         },
+         {
+          "Id": "146364276"
+         },
+         {
+          "Id": "178284808"
+         },
+         {
+          "Id": "369180388"
+         },
+         {
+          "Id": "428813141"
+         },
+         {
+          "Id": "603560415"
+         },
+         {
+          "Id": "678680130"
+         },
+         {
+          "Id": "826220444"
+         },
+         {
+          "Id": "854272354"
+         },
+         {
+          "Id": "995786582"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "3194489940",
+      "Name": "Play_GoblinScream",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_GoblinScream",
+      "GUID": "{806831B8-53C5-4565-9E01-D1C7BCADF964}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.8174436",
+      "DurationMax": "4.117209",
+      "MediaRefs": [
+       {
+        "Id": "238772406"
+       },
+       {
+        "Id": "388675523"
+       },
+       {
+        "Id": "465596775"
+       },
+       {
+        "Id": "772219031"
+       },
+       {
+        "Id": "867709917"
+       }
+      ]
+     },
+     {
+      "Id": "3654905328",
+      "Name": "Play_GunFullReload",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_GunFullReload",
+      "GUID": "{41A2B52C-CB55-4E39-A4C9-111151D80D6A}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2.4927902",
+      "DurationMax": "2.5072308",
+      "MediaRefs": [
+       {
+        "Id": "862523505"
+       }
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "117157013"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "207818496",
+      "Name": "Play_GunShotCrossfade_Pistol",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_GunShotCrossfade_Pistol",
+      "GUID": "{143FBCC0-AAE4-4077-AA83-F1CD94C1D543}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "3",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1613795745",
+         "Id": "51683977",
+         "GUID": "{F01CD304-C1EC-48F3-9C01-900666E84FAD}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "216979150"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1613795745",
+         "Id": "510683180",
+         "GUID": "{C000E687-06E2-4A15-9148-4D47AEA8127E}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "387589181"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1613795745",
+         "Id": "324443136",
+         "GUID": "{75BCB3F6-30D2-4A03-A384-CBC2CCB76E6B}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "128385222"
+         },
+         {
+          "Id": "588222744"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "1029599890",
+      "Name": "Play_GunShotOne_Pistol",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_GunShotOne_Pistol",
+      "GUID": "{E3EE7173-BE6C-49D0-A95A-FE578B27617B}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.9939532",
+      "DurationMax": "1.0996796",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1613795745",
+         "Id": "51683977",
+         "GUID": "{F01CD304-C1EC-48F3-9C01-900666E84FAD}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "59641134"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1613795745",
+         "Id": "510683180",
+         "GUID": "{C000E687-06E2-4A15-9148-4D47AEA8127E}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "397394937"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1613795745",
+         "Id": "324443136",
+         "GUID": "{75BCB3F6-30D2-4A03-A384-CBC2CCB76E6B}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "201690493"
+         }
+        ],
+        "PluginRefs": {
+         "ShareSets": [
+          {
+           "Id": "3043085106"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "Id": "3049745519",
+      "Name": "Play_HealPlaceholder",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_HealPlaceholder",
+      "GUID": "{086D1BD9-7D62-43B7-AAD3-B6401F860065}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "1.8077143",
+      "DurationMax": "2.0290906",
+      "MediaRefs": [
+       {
+        "Id": "1027256650"
+       }
+      ]
+     },
+     {
+      "Id": "3751207316",
+      "Name": "Play_HitMarkerSFX",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_HitMarkerSFX",
+      "GUID": "{4E5440B3-198A-4FCD-BD24-243E42812F19}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.107420705",
+      "DurationMax": "0.11056838",
+      "MediaRefs": [
+       {
+        "Id": "357778280"
+       }
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "777635590"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "2302271445",
+      "Name": "Play_JumpPad",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_JumpPad",
+      "GUID": "{5E821229-3C0F-47B1-8287-E5F891DBCECD}",
+      "MaxAttenuation": "2000",
+      "DurationType": "OneShot",
+      "DurationMin": "2.8009982",
+      "DurationMax": "3.4784412",
+      "MediaRefs": [
+       {
+        "Id": "379004362"
+       }
+      ]
+     },
+     {
+      "Id": "2829586214",
+      "Name": "Play_KickImpact",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_KickImpact",
+      "GUID": "{8282C2C1-CC74-4867-A3AE-A50124C56F8A}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "1",
+      "DurationMax": "1",
+      "MediaRefs": [
+       {
+        "Id": "36965915"
+       }
+      ]
+     },
+     {
+      "Id": "2308898091",
+      "Name": "Play_KickSuperImpact",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_KickSuperImpact",
+      "GUID": "{026B99D1-FB70-451F-AF59-315E066E16D1}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "90290828"
+       }
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "676368029"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "1874897627",
+      "Name": "Play_KillGore",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_KillGore",
+      "GUID": "{B8D35534-B159-4BFF-9039-40EDA12ACB2A}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "1.8340081",
+      "DurationMax": "2.1810155",
+      "MediaRefs": [
+       {
+        "Id": "556149764"
+       },
+       {
+        "Id": "602007151"
+       },
+       {
+        "Id": "737755253"
+       },
+       {
+        "Id": "759110968"
+       }
+      ]
+     },
+     {
+      "Id": "1699062226",
+      "Name": "Play_Lunge_Claws",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Lunge_Claws",
+      "GUID": "{0809534D-5558-40BE-89C7-A315DC96AD36}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.70142204",
+      "DurationMax": "0.70142204",
+      "MediaRefs": [
+       {
+        "Id": "754046622"
+       }
+      ]
+     },
+     {
+      "Id": "694086993",
+      "Name": "Play_Lunge_Stomach",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Lunge_Stomach",
+      "GUID": "{74D79B1F-5C5B-4E26-BE5D-D48AAA5C6179}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.7475249",
+      "DurationMax": "0.7475249",
+      "MediaRefs": [
+       {
+        "Id": "521494092"
+       }
+      ]
+     },
+     {
+      "Id": "3469657123",
+      "Name": "Play_ModuleDenied",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ModuleDenied",
+      "GUID": "{1A8D9B74-1484-4EE4-86D3-BFD8AC30C8DD}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.44544935",
+      "DurationMax": "0.561231",
+      "MediaRefs": [
+       {
+        "Id": "935824904"
+       }
+      ]
+     },
+     {
+      "Id": "1125360191",
+      "Name": "Play_ModulePlace",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ModulePlace",
+      "GUID": "{35F1799E-7C8D-4C70-9102-C69583A256D1}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.8877485",
+      "DurationMax": "2.3784142",
+      "MediaRefs": [
+       {
+        "Id": "945164036"
+       }
+      ]
+     },
+     {
+      "Id": "104315339",
+      "Name": "Play_ModuleRip",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ModuleRip",
+      "GUID": "{306AD8C2-F6AE-4258-AEFE-418B6830423E}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.47193712",
+      "DurationMax": "0.59460354",
+      "MediaRefs": [
+       {
+        "Id": "476595398"
+       },
+       {
+        "Id": "514831486"
+       }
+      ]
+     },
+     {
+      "Id": "1927031969",
+      "Name": "Play_PlayerDash",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_PlayerDash",
+      "GUID": "{9EDAB5E0-2284-4305-9973-9E1F487A7302}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "3.271039",
+      "DurationMax": "3.271039",
+      "MediaRefs": [
+       {
+        "Id": "80469715"
+       },
+       {
+        "Id": "775244281"
+       }
+      ]
+     },
+     {
+      "Id": "3817990921",
+      "Name": "Play_PlayerJump",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_PlayerJump",
+      "GUID": "{C6CBDF6B-0C73-478E-9427-97B8B95CDC8E}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "1",
+      "DurationMax": "1",
+      "MediaRefs": [
+       {
+        "Id": "170769348"
+       }
+      ]
+     },
+     {
+      "Id": "658862086",
+      "Name": "Play_PlayerLand",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_PlayerLand",
+      "GUID": "{1CAC8799-E7A0-40DF-A2D4-6BEB65401C82}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "3.537959",
+      "DurationMax": "3.537959",
+      "MediaRefs": [
+       {
+        "Id": "390435074"
+       }
+      ]
+     },
+     {
+      "Id": "3339544747",
+      "Name": "Play_PlayerMelee",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_PlayerMelee",
+      "GUID": "{1459CAE3-11F7-4060-AFAE-0DC0E7E9DFA5}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "1.0434082",
+      "DurationMax": "1.0434082",
+      "MediaRefs": [
+       {
+        "Id": "871021425"
+       },
+       {
+        "Id": "1065385213"
+       }
+      ]
+     },
+     {
+      "Id": "297129414",
+      "Name": "Play_Playlist_Menu",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_Playlist_Menu",
+      "GUID": "{46BF5F75-6F29-4A7E-B523-360CCDFE22A6}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "308135640"
+       }
+      ]
+     },
+     {
+      "Id": "536317339",
+      "Name": "Play_PoiseBreak",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_PoiseBreak",
+      "GUID": "{2091CFB6-36B5-433E-AB65-5477A0974FF1}",
+      "MaxAttenuation": "2150",
+      "DurationType": "OneShot",
+      "DurationMin": "1.8877485",
+      "DurationMax": "2.1189263",
+      "MediaRefs": [
+       {
+        "Id": "900242760"
+       }
+      ]
+     },
+     {
+      "Id": "2701478992",
+      "Name": "Play_PunchImpact",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_PunchImpact",
+      "GUID": "{0B6D3B0C-F716-46E6-8FEB-C1EBA97F0D51}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.0379592",
+      "DurationMax": "1.0379592",
+      "MediaRefs": [
+       {
+        "Id": "901201311"
+       }
+      ]
+     },
+     {
+      "Id": "1588810716",
+      "Name": "Play_PunchTelegraphSwing",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_PunchTelegraphSwing",
+      "GUID": "{F124BD34-5665-4802-B41A-4F5513EA4E39}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "453643491"
+       }
+      ]
+     },
+     {
+      "Id": "3720412956",
+      "Name": "Play_RedBarrelExplosion",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_RedBarrelExplosion",
+      "GUID": "{5B69A59A-C9B4-4391-B340-C14829F5DFFA}",
+      "MaxAttenuation": "4000",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "1011134638"
+       }
+      ]
+     },
+     {
+      "Id": "2095710408",
+      "Name": "Play_ReloadCylinderDrop",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ReloadCylinderDrop",
+      "GUID": "{2F942335-374B-452A-922E-80F3C352EB1D}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "1.5552155",
+      "DurationMax": "1.5552155",
+      "MediaRefs": [
+       {
+        "Id": "835816819"
+       }
+      ]
+     },
+     {
+      "Id": "77672503",
+      "Name": "Play_ReloadCylinderDrop_Shotgun",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ReloadCylinderDrop_Shotgun",
+      "GUID": "{32210510-D518-4506-B102-21800652445A}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2.7991836",
+      "DurationMax": "2.7991836",
+      "MediaRefs": [
+       {
+        "Id": "602036060"
+       }
+      ]
+     },
+     {
+      "Id": "1506604347",
+      "Name": "Play_ReloadImpact",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ReloadImpact",
+      "GUID": "{87EA3CD6-D399-4F1A-9A5D-23206CE8F472}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2.2368934",
+      "DurationMax": "2.2368934",
+      "MediaRefs": [
+       {
+        "Id": "1063743501"
+       }
+      ]
+     },
+     {
+      "Id": "347552464",
+      "Name": "Play_ReloadImpact_Shotgun",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ReloadImpact_Shotgun",
+      "GUID": "{3524D880-104C-4E1F-AE96-004184074FCF}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2.7991836",
+      "DurationMax": "2.7991836",
+      "MediaRefs": [
+       {
+        "Id": "228723974"
+       }
+      ]
+     },
+     {
+      "Id": "3054792456",
+      "Name": "Play_ReloadWindup",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ReloadWindup",
+      "GUID": "{298A0095-03AD-49AF-8167-3F775E3A68AC}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2",
+      "DurationMax": "2",
+      "MediaRefs": [
+       {
+        "Id": "647130858"
+       }
+      ]
+     },
+     {
+      "Id": "1469425783",
+      "Name": "Play_ReloadWindup_Shotgun",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_ReloadWindup_Shotgun",
+      "GUID": "{4081BDA3-C26C-45F5-ABDD-0AB08E812A9E}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2.7991836",
+      "DurationMax": "2.7991836",
+      "MediaRefs": [
+       {
+        "Id": "114497378"
+       }
+      ]
+     },
+     {
+      "Id": "417532948",
+      "Name": "Play_SMG_R_Eject",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_SMG_R_Eject",
+      "GUID": "{361C5F87-38D2-474D-8D24-B6FA27A8A309}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5",
+      "DurationMax": "2.5",
+      "MediaRefs": [
+       {
+        "Id": "996997786"
+       }
+      ]
+     },
+     {
+      "Id": "2417218575",
+      "Name": "Play_SMG_R_Impact",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_SMG_R_Impact",
+      "GUID": "{9B96A0E8-3389-4070-B4C2-43BBF84DBD89}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5",
+      "DurationMax": "2.5",
+      "MediaRefs": [
+       {
+        "Id": "1039022603"
+       }
+      ]
+     },
+     {
+      "Id": "3873601836",
+      "Name": "Play_SMG_R_Windup",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_SMG_R_Windup",
+      "GUID": "{9A9B7433-D275-47ED-829D-D9CB6C069DF8}",
+      "MaxAttenuation": "1000",
+      "DurationType": "OneShot",
+      "DurationMin": "2.5",
+      "DurationMax": "2.5",
+      "MediaRefs": [
+       {
+        "Id": "814358546"
+       }
+      ]
+     },
+     {
+      "Id": "4268535405",
+      "Name": "Play_Switch_Gameplay",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_Switch_Gameplay",
+      "GUID": "{766652C6-05CA-408B-902B-D5814DD6BACB}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "460336738"
+       }
+      ],
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "3597970659",
+         "Id": "2656882895",
+         "GUID": "{0729E526-6947-4974-88BC-5A421C2C40BA}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "879082318"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "3597970659",
+         "Id": "251412225",
+         "GUID": "{EDA4FA70-9AB3-45E3-945B-62FB9EB5244E}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "490752953"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "3597970659",
+         "Id": "1560169506",
+         "GUID": "{AAD2F131-59A7-4278-9C7E-B5FC6498B513}"
+        },
+        "Children": [
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "851884670",
+           "Id": "2967361734",
+           "GUID": "{E86CA82E-40B9-4922-8365-7689CBA58A2E}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "979933955"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "851884670",
+           "Id": "2885025713",
+           "GUID": "{4CAE0255-085D-4F11-B189-2BC6FCD2D865}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "879082318"
+           },
+           {
+            "Id": "951029464"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "851884670",
+           "Id": "3630028969",
+           "GUID": "{2A6DF415-45DD-4074-83CD-BBDBB714A40E}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "792367426"
+           },
+           {
+            "Id": "951029464"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "851884670",
+           "Id": "3630028971",
+           "GUID": "{4FA6EA98-F43C-4004-A578-732B5599AA2E}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "97716190"
+           },
+           {
+            "Id": "359846762"
+           },
+           {
+            "Id": "905339994"
+           },
+           {
+            "Id": "951029464"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "851884670",
+           "Id": "3630028968",
+           "GUID": "{45BE712E-F55A-4239-A01B-83048732132A}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "216330076"
+           },
+           {
+            "Id": "359846762"
+           },
+           {
+            "Id": "792367426"
+           },
+           {
+            "Id": "905339994"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "851884670",
+           "Id": "748895195",
+           "GUID": "{A3ACFA85-B024-43F1-BBAF-65B789D82752}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "97716190"
+           },
+           {
+            "Id": "359846762"
+           },
+           {
+            "Id": "905339994"
+           },
+           {
+            "Id": "951029464"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "851884670",
+           "Id": "2940792693",
+           "GUID": "{E8C9519D-DDBC-4439-BD66-EE99CBE933AA}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "359846762"
+           },
+           {
+            "Id": "792367426"
+           },
+           {
+            "Id": "905339994"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "3597970659",
+         "Id": "3284038070",
+         "GUID": "{8BACAC16-5E2A-4761-919E-FC84090A0400}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "490752953"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "3597970659",
+         "Id": "1464097230",
+         "GUID": "{A620F553-A266-4DEC-AF45-D9DCBD3B3676}"
+        },
+        "Children": [
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "574587799",
+           "Id": "717651098",
+           "GUID": "{A1B29BFB-0C68-42AE-8F01-1E0224EA03E3}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "739307082"
+           },
+           {
+            "Id": "861994767"
+           },
+           {
+            "Id": "863934950"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "574587799",
+           "Id": "2701694484",
+           "GUID": "{CC78CDE0-BE14-46E4-858C-036F1CADABB9}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "134334499"
+           },
+           {
+            "Id": "536003571"
+           },
+           {
+            "Id": "562146865"
+           },
+           {
+            "Id": "851754865"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "574587799",
+           "Id": "2573275856",
+           "GUID": "{6A3DD158-1F92-4081-AF69-C70919A63D1C}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "40760946"
+           },
+           {
+            "Id": "72494209"
+           },
+           {
+            "Id": "81924325"
+           },
+           {
+            "Id": "170067128"
+           },
+           {
+            "Id": "170555440"
+           },
+           {
+            "Id": "231091633"
+           },
+           {
+            "Id": "240975423"
+           },
+           {
+            "Id": "387658523"
+           },
+           {
+            "Id": "460336738"
+           },
+           {
+            "Id": "490648583"
+           },
+           {
+            "Id": "495276530"
+           },
+           {
+            "Id": "503126295"
+           },
+           {
+            "Id": "513542968"
+           },
+           {
+            "Id": "580936043"
+           },
+           {
+            "Id": "798484418"
+           },
+           {
+            "Id": "915870335"
+           },
+           {
+            "Id": "946409834"
+           },
+           {
+            "Id": "985981269"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "574587799",
+           "Id": "748895195",
+           "GUID": "{77F52BBB-20B5-434D-8ACD-BD860F3A5B11}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "739307082"
+           },
+           {
+            "Id": "861994767"
+           },
+           {
+            "Id": "863934950"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "3597970659",
+         "Id": "514064485",
+         "GUID": "{155BA81F-38BB-45CD-8E7E-5C2F2920F28B}"
+        },
+        "Children": [
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "574587799",
+           "Id": "717651098",
+           "GUID": "{A1B29BFB-0C68-42AE-8F01-1E0224EA03E3}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "739307082"
+           },
+           {
+            "Id": "861994767"
+           },
+           {
+            "Id": "863934950"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "574587799",
+           "Id": "2701694484",
+           "GUID": "{CC78CDE0-BE14-46E4-858C-036F1CADABB9}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "134334499"
+           },
+           {
+            "Id": "536003571"
+           },
+           {
+            "Id": "562146865"
+           },
+           {
+            "Id": "851754865"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "574587799",
+           "Id": "2573275856",
+           "GUID": "{6A3DD158-1F92-4081-AF69-C70919A63D1C}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "40760946"
+           },
+           {
+            "Id": "72494209"
+           },
+           {
+            "Id": "81924325"
+           },
+           {
+            "Id": "170067128"
+           },
+           {
+            "Id": "170555440"
+           },
+           {
+            "Id": "231091633"
+           },
+           {
+            "Id": "240975423"
+           },
+           {
+            "Id": "387658523"
+           },
+           {
+            "Id": "460336738"
+           },
+           {
+            "Id": "490648583"
+           },
+           {
+            "Id": "495276530"
+           },
+           {
+            "Id": "503126295"
+           },
+           {
+            "Id": "513542968"
+           },
+           {
+            "Id": "580936043"
+           },
+           {
+            "Id": "798484418"
+           },
+           {
+            "Id": "915870335"
+           },
+           {
+            "Id": "946409834"
+           },
+           {
+            "Id": "985981269"
+           }
+          ]
+         },
+         {
+          "SwitchValue": {
+           "GroupType": "State",
+           "GroupId": "574587799",
+           "Id": "748895195",
+           "GUID": "{77F52BBB-20B5-434D-8ACD-BD860F3A5B11}"
+          },
+          "MediaRefs": [
+           {
+            "Id": "739307082"
+           },
+           {
+            "Id": "861994767"
+           },
+           {
+            "Id": "863934950"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "796264105",
+      "Name": "Play_transition_effect",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_transition_effect",
+      "GUID": "{E64ADB7D-57E2-4A01-AD8B-519F1B88308D}",
+      "DurationType": "OneShot",
+      "DurationMin": "6.857143",
+      "DurationMax": "6.857143",
+      "MediaRefs": [
+       {
+        "Id": "661203655"
+       }
+      ],
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2662085913"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "2244506081",
+      "Name": "Play_UI_Cancel",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_UI_Cancel",
+      "GUID": "{7832847C-65A2-4AD9-9352-A43377FF082B}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.9430639",
+      "DurationMax": "2.3107054",
+      "MediaRefs": [
+       {
+        "Id": "165023208"
+       }
+      ]
+     },
+     {
+      "Id": "3022734157",
+      "Name": "Play_UI_Confirm",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_UI_Confirm",
+      "GUID": "{999EC023-262C-47A5-BCD7-49C240E519EA}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.8340081",
+      "DurationMax": "2.1810155",
+      "MediaRefs": [
+       {
+        "Id": "996826857"
+       }
+      ]
+     },
+     {
+      "Id": "1339559671",
+      "Name": "Play_UI_Hover",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_UI_Hover",
+      "GUID": "{712FF680-D43B-4817-B850-DFD6935C2F52}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.375506",
+      "DurationMax": "1.6357616",
+      "MediaRefs": [
+       {
+        "Id": "555941076"
+       }
+      ]
+     },
+     {
+      "Id": "113242507",
+      "Name": "Play_Windup",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_Windup",
+      "GUID": "{E793EF33-7123-48FA-BFC7-B1CC0F86A1F9}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "0.9604762",
+      "DurationMax": "0.9604762",
+      "MediaRefs": [
+       {
+        "Id": "888266715"
+       }
+      ]
+     },
+     {
+      "Id": "2278583241",
+      "Name": "Play_womb2",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_womb2",
+      "GUID": "{C6E09893-E213-4D88-A349-28AF4CFC0695}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "375824617"
+       }
+      ]
+     },
+     {
+      "Id": "2874489169",
+      "Name": "SetDeathRTPC_Max",
+      "ObjectPath": "\\Events\\Default Work Unit\\RTPCs\\SetDeathRTPC_Max",
+      "GUID": "{C57B79AE-E481-495E-A3A8-48D7A0ABA600}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3008710063",
+      "Name": "SetDeathRTPC_Min",
+      "ObjectPath": "\\Events\\Default Work Unit\\RTPCs\\SetDeathRTPC_Min",
+      "GUID": "{0F4BA998-B1F1-40B2-AB68-FE068974966F}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2477713992",
+      "Name": "Stop_Ambience",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Stop_Ambience",
+      "GUID": "{6774BECB-DBEC-4251-B444-09DAE2A61A09}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2999730954",
+      "Name": "Stop_Boss_AOE_Charge",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Stop_Boss_AOE_Charge",
+      "GUID": "{95510686-E655-48D9-B87C-1269DEAE7FE7}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3315861254",
+      "Name": "Stop_Boss_Charge_Laser",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Stop_Boss_Charge_Laser",
+      "GUID": "{F82F8280-C716-45D2-B56D-F99F9B6993B3}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2508918835",
+      "Name": "Stop_Boss_Heart_Pump",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Stop_Boss_Heart_Pump",
+      "GUID": "{AABE1BA2-ADBF-478F-999E-0C29C608D959}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2939927259",
+      "Name": "Stop_Boss_Laser",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Stop_Boss_Laser",
+      "GUID": "{FCC08E64-4085-4EFC-804C-99A761151B58}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "1498309477",
+      "Name": "Stop_EnemyOnFireLoop",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Stop_EnemyOnFireLoop",
+      "GUID": "{FA8E2490-DD74-40A8-9864-D0A84480DC0E}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "983167327",
+      "Name": "Stop_GunReload_Full",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Stop_GunReload_Full",
+      "GUID": "{9577E107-F1C6-4FBE-A91D-19A5CFB9CF8A}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2790309903",
+      "Name": "Stop_PlayerDash",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Stop_PlayerDash",
+      "GUID": "{490C3912-07AA-47F0-B110-7D6FA3D84697}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "4043279076",
+      "Name": "Stop_Playlist_Menu",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Stop_Playlist_Menu",
+      "GUID": "{E7A50D2F-E30C-4AEB-B97D-D12FC52C6A54}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2712888427",
+      "Name": "Stop_Switch_Gameplay",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Stop_Switch_Gameplay",
+      "GUID": "{203C04F3-AAB8-49E0-92BF-DF6E6ACF574F}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3252114843",
+      "Name": "Stop_womb2",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Stop_womb2",
+      "GUID": "{56F1E953-3516-4BF8-A14E-D5C07925DC0F}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ],
+    "Busses": [
+     {
+      "Id": "3545700988",
+      "Name": "Reverbs",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs",
+      "GUID": "{225F7EFB-44DB-4291-918C-6FD4B951AA1D}"
+     },
+     {
+      "Id": "3803692087",
+      "Name": "Master Audio Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus",
+      "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
+     }
+    ],
+    "AuxBusses": [
+     {
+      "Id": "713734799",
+      "Name": "RoomVerb_Medium",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\RoomVerb_Medium",
+      "GUID": "{B8AC85F9-D21A-4D6C-A153-7B0AA6586B08}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "1990128658"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "2099197608",
+      "Name": "RoomVerb_Big",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\RoomVerb_Big",
+      "GUID": "{6D46CD03-52F6-43FD-8DCC-3297A400F65E}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "602546716"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "2113258712",
+      "Name": "ZonghaoLevel1",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\ZonghaoLevel1",
+      "GUID": "{BBD4126B-041D-4992-97D7-9C76B9524B90}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "602546716"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "2820219057",
+      "Name": "OutsideVerb",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\OutsideVerb",
+      "GUID": "{6C65E8B9-7D45-47F7-A802-284EB92EDCA0}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "48620415"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "3500829203",
+      "Name": "ChurchVerb_01",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\ChurchVerb_01",
+      "GUID": "{E0A7E248-BCFD-4E8C-B32E-457D0FBC1F73}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2849147824"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "4031502839",
+      "Name": "RoomVerb_Small",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\RoomVerb_Small",
+      "GUID": "{4877AC5C-CE82-44C8-B41E-4D35E6FA53F6}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2995775460"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "4262332367",
+      "Name": "ChurchVerb",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\ChurchVerb",
+      "GUID": "{B791D1B3-0839-404B-8704-34BEC3D5AF93}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2662085913"
+        }
+       ]
+      }
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "779278001",
+      "Name": "Death",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Death",
+      "GUID": "{4C6F807D-1BBE-4BD6-8F23-3E37EF296925}"
+     },
+     {
+      "Id": "1895062634",
+      "Name": "JumpVolumeRTPC",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\JumpVolumeRTPC",
+      "GUID": "{1D15419F-E9E2-4EFC-AE2D-4C3480F4A969}"
+     },
+     {
+      "Id": "2654583815",
+      "Name": "SFX_Volume_RTPC",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\SFX_Volume_RTPC",
+      "GUID": "{5721C8F2-3B7D-4814-8333-35FF356F003D}"
+     },
+     {
+      "Id": "3116026132",
+      "Name": "FootOffset",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\FootOffset",
+      "GUID": "{B0F3401A-E092-45C8-B86F-18774993CDCD}"
+     },
+     {
+      "Id": "3793509843",
+      "Name": "ReloadSpeed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\ReloadSpeed",
+      "GUID": "{8345161B-BAB9-456C-8BDB-FC178D7A571D}"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "574587799",
+      "Name": "GameplayStates",
+      "ObjectPath": "\\States\\Default Work Unit\\GameplayStates",
+      "GUID": "{457E6F6C-D9A9-49B9-AE9A-5788FFFED556}",
+      "States": [
+       {
+        "Id": "717651098",
+        "Name": "InBattle",
+        "ObjectPath": "\\States\\Default Work Unit\\GameplayStates\\InBattle",
+        "GUID": "{A1B29BFB-0C68-42AE-8F01-1E0224EA03E3}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\GameplayStates\\None",
+        "GUID": "{77F52BBB-20B5-434D-8ACD-BD860F3A5B11}"
+       },
+       {
+        "Id": "2573275856",
+        "Name": "BetweenBattles",
+        "ObjectPath": "\\States\\Default Work Unit\\GameplayStates\\BetweenBattles",
+        "GUID": "{6A3DD158-1F92-4081-AF69-C70919A63D1C}"
+       },
+       {
+        "Id": "2701694484",
+        "Name": "PreFirstBattle",
+        "ObjectPath": "\\States\\Default Work Unit\\GameplayStates\\PreFirstBattle",
+        "GUID": "{CC78CDE0-BE14-46E4-858C-036F1CADABB9}"
+       }
+      ]
+     },
+     {
+      "Id": "851884670",
+      "Name": "BossPhases",
+      "ObjectPath": "\\States\\Default Work Unit\\BossPhases",
+      "GUID": "{F0DE1645-448B-48F6-BCE9-BA797937B52B}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\None",
+        "GUID": "{A3ACFA85-B024-43F1-BBAF-65B789D82752}"
+       },
+       {
+        "Id": "2885025713",
+        "Name": "PostBattle",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\PostBattle",
+        "GUID": "{4CAE0255-085D-4F11-B189-2BC6FCD2D865}"
+       },
+       {
+        "Id": "2940792693",
+        "Name": "Trans_Phase2To3",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\Trans_Phase2To3",
+        "GUID": "{E8C9519D-DDBC-4439-BD66-EE99CBE933AA}"
+       },
+       {
+        "Id": "2967361734",
+        "Name": "PreBattle",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\PreBattle",
+        "GUID": "{E86CA82E-40B9-4922-8365-7689CBA58A2E}"
+       },
+       {
+        "Id": "3630028968",
+        "Name": "Phase2",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\Phase2",
+        "GUID": "{45BE712E-F55A-4239-A01B-83048732132A}"
+       },
+       {
+        "Id": "3630028969",
+        "Name": "Phase3",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\Phase3",
+        "GUID": "{2A6DF415-45DD-4074-83CD-BBDBB714A40E}"
+       },
+       {
+        "Id": "3630028971",
+        "Name": "Phase1",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\Phase1",
+        "GUID": "{4FA6EA98-F43C-4004-A578-732B5599AA2E}"
+       }
+      ]
+     },
+     {
+      "Id": "3597970659",
+      "Name": "SectorType",
+      "ObjectPath": "\\States\\Default Work Unit\\SectorType",
+      "GUID": "{DCEBBBD9-9216-4A67-8E49-75A5667B3F8B}",
+      "States": [
+       {
+        "Id": "251412225",
+        "Name": "Shop",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Shop",
+        "GUID": "{EDA4FA70-9AB3-45E3-945B-62FB9EB5244E}"
+       },
+       {
+        "Id": "514064485",
+        "Name": "Fight",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Fight",
+        "GUID": "{155BA81F-38BB-45CD-8E7E-5C2F2920F28B}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\None",
+        "GUID": "{EC33FD9C-4D25-4183-8325-7CE5D0603129}"
+       },
+       {
+        "Id": "1189762416",
+        "Name": "Challenge",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Challenge",
+        "GUID": "{4598C83A-F8DE-45D7-82B2-AAF31E61C646}"
+       },
+       {
+        "Id": "1464097230",
+        "Name": "Elite",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Elite",
+        "GUID": "{A620F553-A266-4DEC-AF45-D9DCBD3B3676}"
+       },
+       {
+        "Id": "1560169506",
+        "Name": "Boss",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Boss",
+        "GUID": "{AAD2F131-59A7-4278-9C7E-B5FC6498B513}"
+       },
+       {
+        "Id": "2656882895",
+        "Name": "Entrance",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Entrance",
+        "GUID": "{0729E526-6947-4974-88BC-5A421C2C40BA}"
+       },
+       {
+        "Id": "3099787076",
+        "Name": "Choice",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Choice",
+        "GUID": "{A27CF367-CC2E-477E-89D0-0BB60AAE7718}"
+       },
+       {
+        "Id": "3284038070",
+        "Name": "Treasure",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Treasure",
+        "GUID": "{8BACAC16-5E2A-4761-919E-FC84090A0400}"
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "466066820",
+      "Name": "FootstepSurface",
+      "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface",
+      "GUID": "{59128379-A4C4-4E80-A554-3CB02D879009}",
+      "Switches": [
+       {
+        "Id": "1216965916",
+        "Name": "Stone",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\Stone",
+        "GUID": "{39A5D3F5-3746-4F55-83F5-8F3B655150DC}"
+       },
+       {
+        "Id": "1240531277",
+        "Name": "WoodBridge",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\WoodBridge",
+        "GUID": "{101E0691-B42A-4CB2-B18D-5627B29C19AF}"
+       },
+       {
+        "Id": "1368087076",
+        "Name": "WoodBasic",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\WoodBasic",
+        "GUID": "{1A525FD0-EAEC-4AB9-BD35-1BBAD39FC43C}"
+       },
+       {
+        "Id": "2473969246",
+        "Name": "Metal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\Metal",
+        "GUID": "{9111CB86-077C-4B17-A548-C1FBAC016E86}"
+       },
+       {
+        "Id": "2741059804",
+        "Name": "NoSurface_Air",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\NoSurface_Air",
+        "GUID": "{76D92963-0EBF-4014-AA01-FE2E28A2E85B}"
+       },
+       {
+        "Id": "4248645337",
+        "Name": "Grass",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\Grass",
+        "GUID": "{EED5AB1B-C390-4BEA-917E-874534243533}"
+       }
+      ]
+     },
+     {
+      "Id": "1011689332",
+      "Name": "ImpactSurface",
+      "ObjectPath": "\\Switches\\Default Work Unit\\ImpactSurface",
+      "GUID": "{931EA544-09F9-4E95-94BB-6B7B225093A1}",
+      "Switches": [
+       {
+        "Id": "1153642577",
+        "Name": "Flesh",
+        "ObjectPath": "\\Switches\\Default Work Unit\\ImpactSurface\\Flesh",
+        "GUID": "{4B7E5036-257D-410D-8408-10531D9A0C51}"
+       },
+       {
+        "Id": "2195636714",
+        "Name": "Dirt",
+        "ObjectPath": "\\Switches\\Default Work Unit\\ImpactSurface\\Dirt",
+        "GUID": "{1F908F15-E86C-4E39-B420-F489111532E6}"
+       },
+       {
+        "Id": "2473969246",
+        "Name": "Metal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\ImpactSurface\\Metal",
+        "GUID": "{8758504D-8D57-4E77-B251-4733FD85E90B}"
+       }
+      ]
+     },
+     {
+      "Id": "1613795745",
+      "Name": "GunType",
+      "ObjectPath": "\\Switches\\Default Work Unit\\GunType",
+      "GUID": "{13B4F7B8-DE34-4CC6-9FF2-85756E8BAF63}",
+      "Switches": [
+       {
+        "Id": "51683977",
+        "Name": "Shotgun",
+        "ObjectPath": "\\Switches\\Default Work Unit\\GunType\\Shotgun",
+        "GUID": "{F01CD304-C1EC-48F3-9C01-900666E84FAD}"
+       },
+       {
+        "Id": "324443136",
+        "Name": "Pistol",
+        "ObjectPath": "\\Switches\\Default Work Unit\\GunType\\Pistol",
+        "GUID": "{75BCB3F6-30D2-4A03-A384-CBC2CCB76E6B}"
+       },
+       {
+        "Id": "510683180",
+        "Name": "SMG",
+        "ObjectPath": "\\Switches\\Default Work Unit\\GunType\\SMG",
+        "GUID": "{C000E687-06E2-4A15-9148-4D47AEA8127E}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{94C6358D-3337-5EF4-8BBA-7F9F2386F819}"
+ }
+}

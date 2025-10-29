@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D5C9C807-5F21-492F-B801-EDAD8A50B3E5}" SchemaVersion="123">
+	<SoundcasterSessions>
+		<WorkUnit Name="Default Work Unit" ID="{D5C9C807-5F21-492F-B801-EDAD8A50B3E5}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="New Soundcaster Session" ID="{8C0E193C-7CB4-4A06-85E6-B0540D29C821}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_ReloadImpact" ID="{87EA3CD6-D399-4F1A-9A5D-23206CE8F472}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_EnemyGunShot1" ID="{13347422-3C5C-40EF-83AA-64013F201F51}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Switch_Gameplay" ID="{3A895366-1769-4C07-99E7-5A8C1B2FE2FC}" WorkUnitID="{7E1368B1-A1BB-47E5-AC9E-8FBEFCEA33F6}"/>
+							<Position X="0" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_GunReload_Full" ID="{9577E107-F1C6-4FBE-A91D-19A5CFB9CF8A}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Boss_Laser" ID="{2DC1CA34-E123-42DB-89B4-587F1D5DECB2}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SetDeathRTPC_Max" ID="{C57B79AE-E481-495E-A3A8-48D7A0ABA600}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="1" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_GunFullReload" ID="{41A2B52C-CB55-4E39-A4C9-111151D80D6A}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_Boss_Laser" ID="{FCC08E64-4085-4EFC-804C-99A761151B58}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="2" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SetDeathRTPC_Min" ID="{0F4BA998-B1F1-40B2-AB68-FE068974966F}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="2" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_ElementalFire" ID="{FAC13495-9024-418E-A6F7-A1B64EF6C505}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_ElementalShock" ID="{DCC686CD-E438-4B99-8ED0-47A89488E9D2}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="3" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_ElementalIce" ID="{5A7A9C04-5E84-45E8-AC1F-52A84ED8D07C}" WorkUnitID="{C44A15BB-FF40-4C06-BC33-63A2072CE464}"/>
+							<Position X="4" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true">
+						<RTPCValue>
+							<GameParameterRef Name="ReloadSpeed" ID="{8345161B-BAB9-456C-8BDB-FC178D7A571D}"/>
+							<Value>1</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="EnemyRangedVolumeRTPC" ID="{B3577AF6-0CA3-45B5-8E5F-6B24CB1D4386}"/>
+							<Value>6.02398123517314E-312</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="FootOffset" ID="{B0F3401A-E092-45C8-B86F-18774993CDCD}"/>
+							<Value>0</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="SFX_Volume_RTPC" ID="{5721C8F2-3B7D-4814-8333-35FF356F003D}"/>
+							<Value>50</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Death" ID="{4C6F807D-1BBE-4BD6-8F23-3E37EF296925}"/>
+							<Value>0</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="JumpVolumeRTPC" ID="{1D15419F-E9E2-4EFC-AE2D-4C3480F4A969}"/>
+							<Value>20</Value>
+						</RTPCValue>
+					</RTPCValueList>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="Walking" ID="{AAB0F4A0-5822-4503-8D5D-0D5C74525A76}"/>
+						<CurrentStateRef Name="Phase1" ID="{4FA6EA98-F43C-4004-A578-732B5599AA2E}"/>
+						<CurrentStateRef Name="BetweenBattles" ID="{6A3DD158-1F92-4081-AF69-C70919A63D1C}"/>
+						<CurrentStateRef Name="Fight" ID="{155BA81F-38BB-45CD-8E7E-5C2F2920F28B}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="Pistol" ID="{75BCB3F6-30D2-4A03-A384-CBC2CCB76E6B}"/>
+						<CurrentSwitchRef Name="ChurchAmb_Desolate" ID="{F4772E42-2817-4ECE-8A63-621E3EAD4BF5}"/>
+						<CurrentSwitchRef Name="Grass" ID="{EED5AB1B-C390-4BEA-917E-874534243533}"/>
+						<CurrentSwitchRef Name="Dirt" ID="{1F908F15-E86C-4E39-B420-F489111532E6}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundcasterSessions>
+</WwiseDocument>

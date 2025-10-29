@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{F834FE9F-E7F7-49EE-BC2D-3F276B98DE0D}" SchemaVersion="123">
+	<Switches>
+		<WorkUnit Name="Default Work Unit" ID="{F834FE9F-E7F7-49EE-BC2D-3F276B98DE0D}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="FootstepSurface" ID="{59128379-A4C4-4E80-A554-3CB02D879009}">
+					<ChildrenList>
+						<Switch Name="Grass" ID="{EED5AB1B-C390-4BEA-917E-874534243533}"/>
+						<Switch Name="Stone" ID="{39A5D3F5-3746-4F55-83F5-8F3B655150DC}"/>
+						<Switch Name="Metal" ID="{9111CB86-077C-4B17-A548-C1FBAC016E86}"/>
+						<Switch Name="WoodBasic" ID="{1A525FD0-EAEC-4AB9-BD35-1BBAD39FC43C}"/>
+						<Switch Name="WoodBridge" ID="{101E0691-B42A-4CB2-B18D-5627B29C19AF}"/>
+						<Switch Name="NoSurface_Air" ID="{76D92963-0EBF-4014-AA01-FE2E28A2E85B}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="Ambiences" ID="{B6C68227-9BF3-4DEC-AF98-B28BAE7653EE}">
+					<ChildrenList>
+						<Switch Name="ChurchAmb_Windy" ID="{07282F94-52C0-4CE3-9709-6862535D9792}"/>
+						<Switch Name="ChurchAmb_Desolate" ID="{F4772E42-2817-4ECE-8A63-621E3EAD4BF5}"/>
+						<Switch Name="Empty" ID="{B35F224C-3CD1-4459-B223-AC78E810A740}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="GunType" ID="{13B4F7B8-DE34-4CC6-9FF2-85756E8BAF63}">
+					<ChildrenList>
+						<Switch Name="Pistol" ID="{75BCB3F6-30D2-4A03-A384-CBC2CCB76E6B}"/>
+						<Switch Name="Shotgun" ID="{F01CD304-C1EC-48F3-9C01-900666E84FAD}"/>
+						<Switch Name="SMG" ID="{C000E687-06E2-4A15-9148-4D47AEA8127E}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="ImpactSurface" ID="{931EA544-09F9-4E95-94BB-6B7B225093A1}">
+					<ChildrenList>
+						<Switch Name="Flesh" ID="{4B7E5036-257D-410D-8408-10531D9A0C51}"/>
+						<Switch Name="Metal" ID="{8758504D-8D57-4E77-B251-4733FD85E90B}"/>
+						<Switch Name="Dirt" ID="{1F908F15-E86C-4E39-B420-F489111532E6}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

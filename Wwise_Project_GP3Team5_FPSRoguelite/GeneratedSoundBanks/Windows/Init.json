@@ -1,0 +1,1152 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "1355168291",
+    "Type": "User",
+    "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
+    "Language": "SFX",
+    "Hash": "{E9D3F52E-D33F-C1AF-33DE-FC74F3ED7749}",
+    "ObjectPath": "Init",
+    "ShortName": "Init",
+    "Path": "Init.bnk",
+    "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "48620415",
+       "Name": "Have_U_Ever_Been_Outside",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Exteriors\\Have_U_Ever_Been_Outside",
+       "GUID": "{FE29AE8D-FD86-4652-A95D-68D32F5760EC}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "602546716",
+       "Name": "Room_Large",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Rooms\\Room_Large",
+       "GUID": "{AD8EFAFC-7121-4D5F-BE4D-B13FBD6CEBAE}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "1990128658",
+       "Name": "Room_Medium",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Rooms\\Room_Medium",
+       "GUID": "{F5C06EC1-E4A4-4332-A7D3-A89E2986B74F}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "2662085913",
+       "Name": "Large_Church1",
+       "ObjectPath": "\\Effects\\Factory Effects\\Matrix Reverb\\Large_Church1",
+       "GUID": "{9B6E8B78-EF8C-494C-AADA-D01CF51B5FAC}",
+       "LibName": "Wwise Matrix Reverb",
+       "LibId": "7536643"
+      },
+      {
+       "Id": "2849147824",
+       "Name": "Medium",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Cathedrals\\Medium",
+       "GUID": "{AEB3F175-958B-45F2-A4C2-3FBD4F456568}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "2995775460",
+       "Name": "Room_Small",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Rooms\\Room_Small",
+       "GUID": "{577F1466-A63B-47F7-98BD-C56E433F8B5D}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "3407225994",
+       "Name": "Phone_Booth",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Claustrophobia\\Phone_Booth",
+       "GUID": "{180A35FE-BF4E-4BCD-8D7F-872B580E55EC}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ],
+     "AudioDevices": [
+      {
+       "Id": "2317455096",
+       "Name": "No_Output",
+       "ObjectPath": "\\Audio Devices\\Default Work Unit\\No_Output",
+       "GUID": "{5BC2B155-834A-4AB7-9F09-A4A391429762}",
+       "LibName": "No Output",
+       "LibId": "11862023"
+      },
+      {
+       "Id": "3859886410",
+       "Name": "System",
+       "ObjectPath": "\\Audio Devices\\Default Work Unit\\System",
+       "GUID": "{16CB9C78-1F27-4E75-B99F-D490E05A7063}",
+       "LibName": "System",
+       "LibId": "11403271"
+      }
+     ]
+    },
+    "Busses": [
+     {
+      "Id": "89505537",
+      "Name": "Gameplay",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Music\\Gameplay",
+      "GUID": "{97AFEE99-2360-4939-9EC6-944C8AD10B09}"
+     },
+     {
+      "Id": "393239870",
+      "Name": "SFX",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX",
+      "GUID": "{6720727A-EDFF-4A06-A150-2C71E1444A02}"
+     },
+     {
+      "Id": "2607556080",
+      "Name": "Menu",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Music\\Menu",
+      "GUID": "{F1D42D9E-0745-46D7-98DB-499838D1CF9C}"
+     },
+     {
+      "Id": "3545700988",
+      "Name": "Reverbs",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs",
+      "GUID": "{225F7EFB-44DB-4291-918C-6FD4B951AA1D}"
+     },
+     {
+      "Id": "3803692087",
+      "Name": "Master Audio Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus",
+      "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
+     },
+     {
+      "Id": "3991942870",
+      "Name": "Music",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Music",
+      "GUID": "{01FF2446-BE29-4FD7-BA13-4AA33A8E75B2}"
+     }
+    ],
+    "AuxBusses": [
+     {
+      "Id": "713734799",
+      "Name": "RoomVerb_Medium",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\RoomVerb_Medium",
+      "GUID": "{B8AC85F9-D21A-4D6C-A153-7B0AA6586B08}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "1990128658"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "2099197608",
+      "Name": "RoomVerb_Big",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\RoomVerb_Big",
+      "GUID": "{6D46CD03-52F6-43FD-8DCC-3297A400F65E}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "602546716"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "2113258712",
+      "Name": "ZonghaoLevel1",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\ZonghaoLevel1",
+      "GUID": "{BBD4126B-041D-4992-97D7-9C76B9524B90}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "602546716"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "2820219057",
+      "Name": "OutsideVerb",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\OutsideVerb",
+      "GUID": "{6C65E8B9-7D45-47F7-A802-284EB92EDCA0}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "48620415"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "3500829203",
+      "Name": "ChurchVerb_01",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\ChurchVerb_01",
+      "GUID": "{E0A7E248-BCFD-4E8C-B32E-457D0FBC1F73}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2849147824"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "3963172074",
+      "Name": "PhoneboothVerb",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\PhoneboothVerb",
+      "GUID": "{2B9A5C07-079E-40D0-8EB3-0D50A031ECC9}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3407225994"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "4031502839",
+      "Name": "RoomVerb_Small",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\RoomVerb_Small",
+      "GUID": "{4877AC5C-CE82-44C8-B41E-4D35E6FA53F6}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2995775460"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "4262332367",
+      "Name": "ChurchVerb",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverbs\\ChurchVerb",
+      "GUID": "{B791D1B3-0839-404B-8704-34BEC3D5AF93}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2662085913"
+        }
+       ]
+      }
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "408135587",
+      "Name": "GameplayPlaybackSpeed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\GameplayPlaybackSpeed",
+      "GUID": "{A98AD9A6-D242-4ED3-8F3C-1E3C7D092E9F}"
+     },
+     {
+      "Id": "779278001",
+      "Name": "Death",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Death",
+      "GUID": "{4C6F807D-1BBE-4BD6-8F23-3E37EF296925}"
+     },
+     {
+      "Id": "822163944",
+      "Name": "SS_Air_RPM",
+      "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_RPM",
+      "GUID": "{A34890AB-B9D5-4526-A64D-5290C43EF2DC}"
+     },
+     {
+      "Id": "1029930033",
+      "Name": "SS_Air_Fury",
+      "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Fury",
+      "GUID": "{A2AE79DC-CA3A-46BA-9652-9986C322A87B}"
+     },
+     {
+      "Id": "1351367891",
+      "Name": "SS_Air_Fear",
+      "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Fear",
+      "GUID": "{F72E0659-4346-4E1C-A1B1-DAB46A05101E}"
+     },
+     {
+      "Id": "1751674941",
+      "Name": "EnemyRangedVolumeRTPC",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\EnemyRangedVolumeRTPC",
+      "GUID": "{B3577AF6-0CA3-45B5-8E5F-6B24CB1D4386}"
+     },
+     {
+      "Id": "1895062634",
+      "Name": "JumpVolumeRTPC",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\JumpVolumeRTPC",
+      "GUID": "{1D15419F-E9E2-4EFC-AE2D-4C3480F4A969}"
+     },
+     {
+      "Id": "2648548617",
+      "Name": "SS_Air_Month",
+      "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Month",
+      "GUID": "{09E2B445-C4A3-447F-B3CA-818A1D925EF7}"
+     },
+     {
+      "Id": "2654583815",
+      "Name": "SFX_Volume_RTPC",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\SFX_Volume_RTPC",
+      "GUID": "{5721C8F2-3B7D-4814-8333-35FF356F003D}"
+     },
+     {
+      "Id": "3002758120",
+      "Name": "SS_Air_Freefall",
+      "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Freefall",
+      "GUID": "{2F2DFE37-4F9E-4D94-83D8-53CCA39781AD}"
+     },
+     {
+      "Id": "3074696722",
+      "Name": "SS_Air_Size",
+      "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Size",
+      "GUID": "{1329EBEF-A193-472E-A38C-64668B494879}"
+     },
+     {
+      "Id": "3116026132",
+      "Name": "FootOffset",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\FootOffset",
+      "GUID": "{B0F3401A-E092-45C8-B86F-18774993CDCD}"
+     },
+     {
+      "Id": "3203397129",
+      "Name": "SS_Air_TimeOfDay",
+      "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_TimeOfDay",
+      "GUID": "{536FA72C-8C7E-4C8B-AE03-EF34FDADC314}"
+     },
+     {
+      "Id": "3715662592",
+      "Name": "SS_Air_Storm",
+      "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Storm",
+      "GUID": "{E93F8CDB-06D1-4737-ACAF-7CD44BBED783}"
+     },
+     {
+      "Id": "3793509843",
+      "Name": "ReloadSpeed",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\ReloadSpeed",
+      "GUID": "{8345161B-BAB9-456C-8BDB-FC178D7A571D}"
+     },
+     {
+      "Id": "3847924954",
+      "Name": "SS_Air_Presence",
+      "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Presence",
+      "GUID": "{E3B7811A-7B2F-490F-B44F-5FE51B468041}"
+     },
+     {
+      "Id": "4160247818",
+      "Name": "SS_Air_Turbulence",
+      "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Turbulence",
+      "GUID": "{EDA87B19-73AA-40A0-9F19-2073606DB710}"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "574587799",
+      "Name": "GameplayStates",
+      "ObjectPath": "\\States\\Default Work Unit\\GameplayStates",
+      "GUID": "{457E6F6C-D9A9-49B9-AE9A-5788FFFED556}",
+      "States": [
+       {
+        "Id": "717651098",
+        "Name": "InBattle",
+        "ObjectPath": "\\States\\Default Work Unit\\GameplayStates\\InBattle",
+        "GUID": "{A1B29BFB-0C68-42AE-8F01-1E0224EA03E3}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\GameplayStates\\None",
+        "GUID": "{77F52BBB-20B5-434D-8ACD-BD860F3A5B11}"
+       },
+       {
+        "Id": "2573275856",
+        "Name": "BetweenBattles",
+        "ObjectPath": "\\States\\Default Work Unit\\GameplayStates\\BetweenBattles",
+        "GUID": "{6A3DD158-1F92-4081-AF69-C70919A63D1C}"
+       },
+       {
+        "Id": "2701694484",
+        "Name": "PreFirstBattle",
+        "ObjectPath": "\\States\\Default Work Unit\\GameplayStates\\PreFirstBattle",
+        "GUID": "{CC78CDE0-BE14-46E4-858C-036F1CADABB9}"
+       }
+      ]
+     },
+     {
+      "Id": "851884670",
+      "Name": "BossPhases",
+      "ObjectPath": "\\States\\Default Work Unit\\BossPhases",
+      "GUID": "{F0DE1645-448B-48F6-BCE9-BA797937B52B}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\None",
+        "GUID": "{A3ACFA85-B024-43F1-BBAF-65B789D82752}"
+       },
+       {
+        "Id": "2885025713",
+        "Name": "PostBattle",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\PostBattle",
+        "GUID": "{4CAE0255-085D-4F11-B189-2BC6FCD2D865}"
+       },
+       {
+        "Id": "2940792693",
+        "Name": "Trans_Phase2To3",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\Trans_Phase2To3",
+        "GUID": "{E8C9519D-DDBC-4439-BD66-EE99CBE933AA}"
+       },
+       {
+        "Id": "2967361734",
+        "Name": "PreBattle",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\PreBattle",
+        "GUID": "{E86CA82E-40B9-4922-8365-7689CBA58A2E}"
+       },
+       {
+        "Id": "3630028968",
+        "Name": "Phase2",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\Phase2",
+        "GUID": "{45BE712E-F55A-4239-A01B-83048732132A}"
+       },
+       {
+        "Id": "3630028969",
+        "Name": "Phase3",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\Phase3",
+        "GUID": "{2A6DF415-45DD-4074-83CD-BBDBB714A40E}"
+       },
+       {
+        "Id": "3630028971",
+        "Name": "Phase1",
+        "ObjectPath": "\\States\\Default Work Unit\\BossPhases\\Phase1",
+        "GUID": "{4FA6EA98-F43C-4004-A578-732B5599AA2E}"
+       }
+      ]
+     },
+     {
+      "Id": "2470328564",
+      "Name": "Intensity",
+      "ObjectPath": "\\States\\Default Work Unit\\Intensity",
+      "GUID": "{91C569B6-6888-456E-8F4E-AE4680291254}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\Intensity\\None",
+        "GUID": "{3E04D155-EE56-4297-B051-6A36E19E21C0}"
+       },
+       {
+        "Id": "2678230380",
+        "Name": "Level3",
+        "ObjectPath": "\\States\\Default Work Unit\\Intensity\\Level3",
+        "GUID": "{11DC9613-F5E7-4B47-8EAF-A16C1B7A2985}"
+       },
+       {
+        "Id": "2678230381",
+        "Name": "Level2",
+        "ObjectPath": "\\States\\Default Work Unit\\Intensity\\Level2",
+        "GUID": "{55BF148B-8582-4909-A35E-E69E231E53AF}"
+       },
+       {
+        "Id": "2678230382",
+        "Name": "Level1",
+        "ObjectPath": "\\States\\Default Work Unit\\Intensity\\Level1",
+        "GUID": "{B58AD46F-6956-4898-941F-BD6130EB862D}"
+       }
+      ]
+     },
+     {
+      "Id": "3597970659",
+      "Name": "SectorType",
+      "ObjectPath": "\\States\\Default Work Unit\\SectorType",
+      "GUID": "{DCEBBBD9-9216-4A67-8E49-75A5667B3F8B}",
+      "States": [
+       {
+        "Id": "251412225",
+        "Name": "Shop",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Shop",
+        "GUID": "{EDA4FA70-9AB3-45E3-945B-62FB9EB5244E}"
+       },
+       {
+        "Id": "514064485",
+        "Name": "Fight",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Fight",
+        "GUID": "{155BA81F-38BB-45CD-8E7E-5C2F2920F28B}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\None",
+        "GUID": "{EC33FD9C-4D25-4183-8325-7CE5D0603129}"
+       },
+       {
+        "Id": "1189762416",
+        "Name": "Challenge",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Challenge",
+        "GUID": "{4598C83A-F8DE-45D7-82B2-AAF31E61C646}"
+       },
+       {
+        "Id": "1464097230",
+        "Name": "Elite",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Elite",
+        "GUID": "{A620F553-A266-4DEC-AF45-D9DCBD3B3676}"
+       },
+       {
+        "Id": "1560169506",
+        "Name": "Boss",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Boss",
+        "GUID": "{AAD2F131-59A7-4278-9C7E-B5FC6498B513}"
+       },
+       {
+        "Id": "2656882895",
+        "Name": "Entrance",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Entrance",
+        "GUID": "{0729E526-6947-4974-88BC-5A421C2C40BA}"
+       },
+       {
+        "Id": "3099787076",
+        "Name": "Choice",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Choice",
+        "GUID": "{A27CF367-CC2E-477E-89D0-0BB60AAE7718}"
+       },
+       {
+        "Id": "3284038070",
+        "Name": "Treasure",
+        "ObjectPath": "\\States\\Default Work Unit\\SectorType\\Treasure",
+        "GUID": "{8BACAC16-5E2A-4761-919E-FC84090A0400}"
+       }
+      ]
+     },
+     {
+      "Id": "4069290704",
+      "Name": "PlayerStates",
+      "ObjectPath": "\\States\\Default Work Unit\\PlayerStates",
+      "GUID": "{D629D37F-EE25-47F6-9380-62836B89B285}",
+      "States": [
+       {
+        "Id": "340271938",
+        "Name": "Walking",
+        "ObjectPath": "\\States\\Default Work Unit\\PlayerStates\\Walking",
+        "GUID": "{AAB0F4A0-5822-4503-8D5D-0D5C74525A76}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\PlayerStates\\None",
+        "GUID": "{3D44C848-C05F-4667-8DD9-D5488295144B}"
+       },
+       {
+        "Id": "3863236874",
+        "Name": "Running",
+        "ObjectPath": "\\States\\Default Work Unit\\PlayerStates\\Running",
+        "GUID": "{D476DAED-A77B-4977-B8A6-F999CD30D350}"
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "466066820",
+      "Name": "FootstepSurface",
+      "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface",
+      "GUID": "{59128379-A4C4-4E80-A554-3CB02D879009}",
+      "Switches": [
+       {
+        "Id": "1216965916",
+        "Name": "Stone",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\Stone",
+        "GUID": "{39A5D3F5-3746-4F55-83F5-8F3B655150DC}"
+       },
+       {
+        "Id": "1240531277",
+        "Name": "WoodBridge",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\WoodBridge",
+        "GUID": "{101E0691-B42A-4CB2-B18D-5627B29C19AF}"
+       },
+       {
+        "Id": "1368087076",
+        "Name": "WoodBasic",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\WoodBasic",
+        "GUID": "{1A525FD0-EAEC-4AB9-BD35-1BBAD39FC43C}"
+       },
+       {
+        "Id": "2473969246",
+        "Name": "Metal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\Metal",
+        "GUID": "{9111CB86-077C-4B17-A548-C1FBAC016E86}"
+       },
+       {
+        "Id": "2741059804",
+        "Name": "NoSurface_Air",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\NoSurface_Air",
+        "GUID": "{76D92963-0EBF-4014-AA01-FE2E28A2E85B}"
+       },
+       {
+        "Id": "4248645337",
+        "Name": "Grass",
+        "ObjectPath": "\\Switches\\Default Work Unit\\FootstepSurface\\Grass",
+        "GUID": "{EED5AB1B-C390-4BEA-917E-874534243533}"
+       }
+      ]
+     },
+     {
+      "Id": "1011689332",
+      "Name": "ImpactSurface",
+      "ObjectPath": "\\Switches\\Default Work Unit\\ImpactSurface",
+      "GUID": "{931EA544-09F9-4E95-94BB-6B7B225093A1}",
+      "Switches": [
+       {
+        "Id": "1153642577",
+        "Name": "Flesh",
+        "ObjectPath": "\\Switches\\Default Work Unit\\ImpactSurface\\Flesh",
+        "GUID": "{4B7E5036-257D-410D-8408-10531D9A0C51}"
+       },
+       {
+        "Id": "2195636714",
+        "Name": "Dirt",
+        "ObjectPath": "\\Switches\\Default Work Unit\\ImpactSurface\\Dirt",
+        "GUID": "{1F908F15-E86C-4E39-B420-F489111532E6}"
+       },
+       {
+        "Id": "2473969246",
+        "Name": "Metal",
+        "ObjectPath": "\\Switches\\Default Work Unit\\ImpactSurface\\Metal",
+        "GUID": "{8758504D-8D57-4E77-B251-4733FD85E90B}"
+       }
+      ]
+     },
+     {
+      "Id": "1017660616",
+      "Name": "Ambiences",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Ambiences",
+      "GUID": "{B6C68227-9BF3-4DEC-AF98-B28BAE7653EE}",
+      "Switches": [
+       {
+        "Id": "3354297748",
+        "Name": "Empty",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Ambiences\\Empty",
+        "GUID": "{B35F224C-3CD1-4459-B223-AC78E810A740}"
+       },
+       {
+        "Id": "3877224390",
+        "Name": "ChurchAmb_Windy",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Ambiences\\ChurchAmb_Windy",
+        "GUID": "{07282F94-52C0-4CE3-9709-6862535D9792}"
+       },
+       {
+        "Id": "4245300256",
+        "Name": "ChurchAmb_Desolate",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Ambiences\\ChurchAmb_Desolate",
+        "GUID": "{F4772E42-2817-4ECE-8A63-621E3EAD4BF5}"
+       }
+      ]
+     },
+     {
+      "Id": "1613795745",
+      "Name": "GunType",
+      "ObjectPath": "\\Switches\\Default Work Unit\\GunType",
+      "GUID": "{13B4F7B8-DE34-4CC6-9FF2-85756E8BAF63}",
+      "Switches": [
+       {
+        "Id": "51683977",
+        "Name": "Shotgun",
+        "ObjectPath": "\\Switches\\Default Work Unit\\GunType\\Shotgun",
+        "GUID": "{F01CD304-C1EC-48F3-9C01-900666E84FAD}"
+       },
+       {
+        "Id": "324443136",
+        "Name": "Pistol",
+        "ObjectPath": "\\Switches\\Default Work Unit\\GunType\\Pistol",
+        "GUID": "{75BCB3F6-30D2-4A03-A384-CBC2CCB76E6B}"
+       },
+       {
+        "Id": "510683180",
+        "Name": "SMG",
+        "ObjectPath": "\\Switches\\Default Work Unit\\GunType\\SMG",
+        "GUID": "{C000E687-06E2-4A15-9148-4D47AEA8127E}"
+       }
+      ]
+     }
+    ],
+    "AcousticTextures": [
+     {
+      "Id": "504532776",
+      "Name": "Brick",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Brick",
+      "GUID": "{B086A5A9-F204-4C53-A838-BDB18B18F6D6}",
+      "Color": "8",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "12"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "18"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "23"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "35"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "513139656",
+      "Name": "Mountain",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Mountain",
+      "GUID": "{C5933731-001A-4AB4-98DD-9B033A8C8EAB}",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "841620460",
+      "Name": "Concrete",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Concrete",
+      "GUID": "{5CF81C00-2896-4AE0-AF7C-3080BDABA682}",
+      "Color": "27",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "6"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "6"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "6"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "14"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "1755085759",
+      "Name": "Wood_Deep",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Wood_Deep",
+      "GUID": "{5246478E-C5DA-4E0C-A0DE-C98D1479529A}",
+      "Color": "9",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "1"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "8"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "20"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "35"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "1873957695",
+      "Name": "Anechoic",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Anechoic",
+      "GUID": "{8B0AC232-02E2-4EDE-BEAC-FDD1A900E3ED}",
+      "Color": "13",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "1970351858",
+      "Name": "Fabric",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Fabric",
+      "GUID": "{8381D532-DB6E-4EED-A7A3-BC7B0A0B8BA8}",
+      "Color": "4",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "3"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "13"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "48"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "72"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2058049674",
+      "Name": "Wood",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Wood",
+      "GUID": "{1FFFBC96-6FE7-489E-BA6C-7C14A71391AE}",
+      "Color": "7",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "32"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "25"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "20"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "35"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2412606308",
+      "Name": "Carpet",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Carpet",
+      "GUID": "{34227589-DC56-4260-96C4-B9F4B669092B}",
+      "Color": "17",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "46"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "45"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "76"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2637588553",
+      "Name": "Tile",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Tile",
+      "GUID": "{A882DAC4-132A-47B7-BA9D-B9907BA29CC0}",
+      "Color": "16",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "67"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "41"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "12"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2928161104",
+      "Name": "Curtains",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Curtains",
+      "GUID": "{F8E69E33-5C97-4968-B508-A1535F2D66E8}",
+      "Color": "3",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "7"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "60"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "84"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "3195498748",
+      "Name": "Cork_Tiles",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Cork_Tiles",
+      "GUID": "{30D2C919-925F-4143-8906-3DBB3C4AE5E2}",
+      "Color": "19",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "14"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "30"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "73"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "3670307564",
+      "Name": "Drywall",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Drywall",
+      "GUID": "{68A4E3F4-4C0B-4687-A8B8-A84DB93DBC8F}",
+      "Color": "15",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "4168643977",
+      "Name": "Acoustic_Banner",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Acoustic_Banner",
+      "GUID": "{2F2D53F2-DACC-408E-8B88-98B1B52A26D6}",
+      "Color": "10",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "37"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "4262522749",
+      "Name": "Wood_Bright",
+      "ObjectPath": "\\Virtual Acoustics\\Factory Acoustic Textures\\Textures\\Wood_Bright",
+      "GUID": "{7B85D1E5-C1A2-4E63-9A13-CEC54B641ADC}",
+      "Color": "20",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "32"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "25"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "10"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "9"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{843BDE5D-97F3-FE5B-539C-3117F2F1EEA8}"
+ }
+}

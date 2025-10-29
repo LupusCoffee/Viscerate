@@ -1,0 +1,21 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "3017428748",
+    "Type": "User",
+    "GUID": "{89DB65F5-696F-40A3-987B-58A3CD54A412}",
+    "Language": "SFX",
+    "Hash": "{F1A63A2D-42B5-5EFD-F1B4-FB92CBF10F68}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\MusicBank",
+    "ShortName": "MusicBank",
+    "Path": "MusicBank.bnk"
+   }
+  ],
+  "FileHash": "{A627E86D-EF25-CAEA-0196-86C39D050E96}"
+ }
+}
